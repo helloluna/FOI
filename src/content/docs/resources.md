@@ -18,7 +18,7 @@ Each document is a structural artifact:
 
 ## 2026 Source Update
 
-_Last updated: 29 November 2026._
+_Last updated: 30 November 2026._
 
 The latest decisions and correspondence are reflected in the [Action Log](/action-log). Links to publicly issued material are provided where available. Documents received directly by the applicant are listed below by title and date while suitable publication copies are prepared. Listing a document here does not indicate that it has been uploaded, or that its entire content may be published.
 
@@ -65,20 +65,31 @@ DPIRD, FOI2025-059, release supplied on 28 April 2026. The files below are the p
 
 This index describes only the documents actually supplied. The FOI decision and addendum remain the authoritative records of access granted, edited, refused, and documents not located. The disclosure does not establish that training was adequate, that records were lawfully disposed of in practice, or that no other administrative records exist.
 
+### 2026 correspondence — archival email transcripts
+
+The following files reproduce selected original email body text, not reconstructed summaries. Each identifies the date, institutional role, subject, reproduced passage and omissions. Personal identifiers, signatures, contact details and quoted duplicate threads have been removed. Source wording, including apparent errors, is retained within the marked passages; only line wrapping is normalised. Full original messages are retained privately. These transcriptions are not facsimiles or official publications by the agencies.
+
+| Date | Record | Scope |
+|---|---|---|
+| 10 Apr 2026 | [10 April — ER5 transmission email](/resources/OIC_F2026202_2026-04-10_Transmission.txt) | Transmission email only; attached OIC letter not reproduced |
+| 26–29 Jun 2026 | [26–29 June — ER4 continuation and acknowledgment](/resources/OIC_F2026197_2026-06-26_29_Continuation.txt) | Applicant's continuation and OIC acknowledgment |
+| 14–15 Jul 2026 | [14–15 July — ER3 allocation and applicant continuation](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt) | Allocation and applicant's opening sections; ongoing merits submissions not reproduced |
+| 15–16 Sep 2026 | [15–16 September — ER2/ER3 continuation](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt) | Invitation to reconsider, confirmation to continue and OIC response |
+| 25 Nov 2026 | [25 November — applicant's systemic investigation topic suggestion](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt) | Applicant's own substantive topic suggestion; not a response or investigation decision |
+
+For the July ER3 submission, the released agency evidence is separately available in the [FOI4 disclosure index](#foi4-115-page-disclosure). The September OIC final decision note is available as its original PDF above.
+
 ### Primary documents held — publication copies not yet added
 
 | Record | Date | Matter |
 |---|---|---|
-| Applicant confirmation to continue and OIC receipt | 26–29 Jun 2026 | ER4 |
-| OIC allocation correspondence and applicant's further submissions | 14–15 Jul 2026 | ER3 |
-| OIC and applicant continuation correspondence | 15–16 Sep 2026 | ER2 and ER3 |
-| OIC external review correspondence | 10 Apr 2026 | ER5 |
+| Full OIC preliminary correspondence and applicant's substantive submissions (selected procedural extracts above) | 14–15 Jul 2026 | ER3 |
+| OIC letter attached to 10 April transmission email | 10 Apr 2026 | ER5 |
 | Renewed administrative complaint and follow-up | 27 Oct and 15 Nov 2026 | Ombudsman — DPIRD |
 | Decision not to investigate and clarification | 20 and 25 Nov 2026 | Ombudsman — DPIRD |
 | Service complaint and automated receipt | 25 Nov 2026 | Ombudsman — procedural advice |
-| Systemic investigation topic suggestion | 25 Nov 2026 | Ombudsman — DI administration |
 
-No new personal addresses, private contact details or raw private emails are reproduced in this register. The primary records are retained separately until privacy, publication and any confidentiality requirements have been checked.
+No full private email threads or personal contact details are reproduced. The unpublished Ombudsman correspondence and committee materials remain separate pending publication review; the public topic suggestion is the applicant's own submission. The complete source records are retained privately.
 
 ---
 
