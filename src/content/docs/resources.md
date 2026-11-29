@@ -40,7 +40,7 @@ The latest decisions and correspondence are reflected in the [Action Log](/actio
 
 The September decision note is the version designated for publication, not the separate private letter to the applicant. The decision number and citation follow the heading on page 1 and the official decision index; the original note's footer contains a different citation number and is retained unaltered. Redacted DPIRD copies retain the original page order, content and government-issued layout, except for the applicant identifying details. Their private originals are retained separately.
 
-### FOI4 — 115-page disclosure
+### FOI4 115-page disclosure
 
 DPIRD, FOI2025-059, release supplied on 28 April 2026. The files below are the published archival copies of all 115 pages in the supplied packet. They are grouped by subject while retaining the government document numbering and original packet-page references. Original agency edits, including exemptions and out-of-scope markings, remain visible. Additional black redaction boxes remove applicant names on nine search forms and a local account identifier on one form. Copies are flattened and compressed at 200 dpi to remove hidden source objects and preserve the visible released record. The unmodified packet is retained privately.
 
