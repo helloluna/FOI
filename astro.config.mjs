@@ -31,6 +31,7 @@ export default defineConfig({
         {
           label: 'Analyses & Evidence',
           items: [
+            { label: 'Oversight Matrix', link: '/oversight-matrix' },
             { label: 'The Illusion of Democratic Oversight', link: '/democratic-illusion' },
             { label: 'WA OIC: Systemic Resource Starvation (2002–2025)', link: '/oic-starvation' },
           ],

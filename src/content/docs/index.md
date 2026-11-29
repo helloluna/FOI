@@ -68,12 +68,13 @@ The dates above identify the latest confirmed events in the records examined; th
 
 ## 🧩 Analyses & Evidence
 
+- [Oversight Matrix](/oversight-matrix) — a current, evidence-linked map of institutional mandates, access thresholds, observed responses and unresolved questions.
 - [Official Claims vs. Reality](/contradictions) — compares official statements with records obtained through the archive.
 - [25 Years of Legislative Theatre](/legislative-timeline) — a historical interpretation of reform, implementation and oversight.
 - [The Illusion of Democratic Oversight](/democratic-illusion) — the archive's broader institutional and philosophical argument.
 - [WA OIC: Systemic Resource Starvation (2002–2025)](/oic-starvation) — historical analysis of resourcing and review performance.
 
-**Editorial note:** These longer analytical pages predate the September 2026 final decision and several later disclosures. They are retained as earlier analysis pending a detailed source and calculation review. Where their conclusions conflict with the updated Action Log, the scope-qualified findings in the current record take precedence. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
+**Editorial note:** Apart from the new Oversight Matrix, the longer analytical pages predate the September 2026 final decision and several later disclosures. They are retained as earlier analysis pending a detailed source and calculation review. Where their conclusions conflict with the updated Action Log, the scope-qualified findings in the current record take precedence. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
 
 ---
 
@@ -97,6 +98,7 @@ The evidence is allowed to change the argument.
 
 - 📜 [Action Log](/action-log) — chronology of requests and responses
 - 📂 [Resources](/resources) — source documents and publication register
+- 🧭 [Oversight Matrix](/oversight-matrix) — pathways, limits and outstanding questions
 - ⚖️ [Official Claims vs. Reality](/contradictions) — comparisons
 - 🏛️ [Legislative Timeline](/legislative-timeline) — historical context
 - 🧩 [Democratic Oversight](/democratic-illusion) — interpretation
