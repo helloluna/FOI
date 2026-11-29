@@ -40,6 +40,31 @@ The latest decisions and correspondence are reflected in the [Action Log](/actio
 
 The September decision note is the version designated for publication, not the separate private letter to the applicant. The decision number and citation follow the heading on page 1 and the official decision index; the original note's footer contains a different citation number and is retained unaltered. Redacted DPIRD copies retain the original page order, content and government-issued layout, except for the applicant identifying details. Their private originals are retained separately.
 
+### FOI4 — 115-page disclosure
+
+DPIRD, FOI2025-059, release supplied on 28 April 2026. The files below are the published archival copies of all 115 pages in the supplied packet. They are grouped by subject while retaining the government document numbering and original packet-page references. Original agency edits, including exemptions and out-of-scope markings, remain visible. Additional black redaction boxes remove applicant names on nine search forms and a local account identifier on one form. Copies are flattened and compressed at 200 dpi to remove hidden source objects and preserve the visible released record. The unmodified packet is retained privately.
+
+| Part | Document / link | DPIRD document no. | Original packet pages | Pages |
+|---|---|---|---|---:|
+| 1 | [Appointment and designation templates](/resources/FOI2025-059_Release_01_Appointment_Templates.pdf) | 1, 1a–c, 12, 12a–b | 1–5, 36–39 | 9 |
+| 2 | [FOI search records](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf) | 2–11 | 6–35 | 30 |
+| 3 | [Recordkeeping Plan 2024 (RKP2024016)](/resources/FOI2025-059_Release_03_Recordkeeping_Plan_2024.pdf) | 13 | 40–47 | 8 |
+| 4 | [Animal Welfare 2020 training material](/resources/FOI2025-059_Release_04_Animal_Welfare_Training.pdf) | 14 | 48–77 | 30 |
+| 5 | [Inspector appointment registers](/resources/FOI2025-059_Release_05_Inspector_Registers.pdf) | 15–16 | 78–81 | 4 |
+| 6 | [The Regulatory Role training material](/resources/FOI2025-059_Release_06_Regulatory_Role_Training.pdf) | 17 | 82–95 | 14 |
+| 7 | [Retention and Disposal Schedule RD2011014](/resources/FOI2025-059_Release_07_Retention_Disposal_Schedule.pdf) | 18 | 96–115 | 20 |
+| **Total** | | | **1–115** | **115** |
+
+**Citation guide:** Cite FOI2025-059, the government document number and the original packet page, where relevant. Part 1 combines two original page ranges. Each file includes PDF page labels corresponding to its original packet pages; a browser's page number may instead show the page's position in that file.
+
+- [FOI3 search records — Documents 2–7](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1): original packet pp. 6–23.
+- [FOI2 search records — Documents 8–10](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=19): original packet pp. 24–32.
+- [FOI1 search records — Document 11](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=28): original packet pp. 33–35.
+- [Recordkeeping Plan sections 5.9–5.11](/resources/FOI2025-059_Release_03_Recordkeeping_Plan_2024.pdf#page=7): original packet pp. 46–47, printed plan pp. 47–48.
+- [Legacy retention schedule entries](/resources/FOI2025-059_Release_07_Retention_Disposal_Schedule.pdf#page=14): original packet pp. 109–111 (appointments and animal welfare records); original packet p. 115 ([General Inspectors database entry](/resources/FOI2025-059_Release_07_Retention_Disposal_Schedule.pdf#page=20)).
+
+This index describes only the documents actually supplied. The FOI decision and addendum remain the authoritative records of access granted, edited, refused, and documents not located. The disclosure does not establish that training was adequate, that records were lawfully disposed of in practice, or that no other administrative records exist.
+
 ### Primary documents held — publication copies not yet added
 
 | Record | Date | Matter |
