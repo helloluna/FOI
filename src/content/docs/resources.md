@@ -18,7 +18,7 @@ Each document is a structural artifact:
 
 ## 2026 Source Update
 
-_Last updated: 25 November 2026._
+_Last updated: 29 November 2026._
 
 The latest decisions and correspondence are reflected in the [Action Log](/action-log). Links to publicly issued material are provided where available. Documents received directly by the applicant are listed below by title and date while suitable publication copies are prepared. Listing a document here does not indicate that it has been uploaded, or that its entire content may be published.
 
@@ -30,15 +30,22 @@ The latest decisions and correspondence are reflected in the [Action Log](/actio
 - ✓ [Ombudsman WA — public invitation for investigation topic suggestions, 16 June 2026](https://ombudsman.wa.gov.au/about-us/news-and-events/lifting-veil-our-new-investigation-standards) — includes access to the Investigation Standards.
 - ✓ [Ombudsman WA — feedback procedure](https://ombudsman.wa.gov.au/about-us/about/feedback) — separate service feedback and review processes.
 
+### Formal decisions — archival PDF copies
+
+| Date | Primary document | Publication treatment |
+|---|---|---|
+| 28 Apr 2026 | [FOI2025-059 — Notice of Decision and document schedule](/resources/FOI2025-059_2026-04-28_Notice_of_Decision.pdf) | 17 pages; applicant identifying details removed, other text retained |
+| 26 Jun 2026 | [FOI2025-059 — Addendum Notice of Decision](/resources/FOI2025-059_2026-06-26_Addendum_Notice_of_Decision.pdf) | 18 pages; applicant identifying details removed, other text retained |
+| 7 Sep 2026 | [D0182026 — Re MW2 [2026] WAICmr 18](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf) | 5 pages; byte-identical to the OIC decision note supplied to the applicant |
+
+The September decision note is the version designated for publication, not the separate private letter to the applicant. The decision number and citation follow the heading on page 1 and the official decision index; the original note's footer contains a different citation number and is retained unaltered. Redacted DPIRD copies retain the original page order, content and government-issued layout, except for the applicant identifying details. Their private originals are retained separately.
+
 ### Primary documents held — publication copies not yet added
 
 | Record | Date | Matter |
 |---|---|---|
-| DPIRD Notice of Decision and document schedule | 28 Apr 2026 | FOI2025-059 |
-| DPIRD Addendum Notice of Decision | 26 Jun 2026 | FOI2025-059 |
 | Applicant confirmation to continue and OIC receipt | 26–29 Jun 2026 | ER4 |
 | OIC allocation correspondence and applicant's further submissions | 14–15 Jul 2026 | ER3 |
-| OIC final decision note | 7 Sep 2026 | F2025236 / D0182026 (public index above) |
 | OIC and applicant continuation correspondence | 15–16 Sep 2026 | ER2 and ER3 |
 | OIC external review correspondence | 10 Apr 2026 | ER5 |
 | Renewed administrative complaint and follow-up | 27 Oct and 15 Nov 2026 | Ombudsman — DPIRD |
