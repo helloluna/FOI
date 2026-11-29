@@ -18,6 +18,8 @@ Each document is a structural artifact:
 
 ## 2026 Source Update
 
+For a source-linked map of the institutions, observed responses and remaining questions, see the [Oversight Matrix](/oversight-matrix).
+
 _Last updated: 30 November 2026._
 
 The latest decisions and correspondence are reflected in the [Action Log](/action-log). Links to publicly issued material are provided where available. Documents received directly by the applicant are listed below by title and date while suitable publication copies are prepared. Listing a document here does not indicate that it has been uploaded, or that its entire content may be published.
