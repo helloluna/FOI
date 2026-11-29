@@ -126,6 +126,6 @@ The record does not establish a universal rule excluding animal welfare matters 
 
 A new substantive evaluation, released record, decision to investigate, audit report or documented reform may change the matrix. A later procedural refusal may change it too. Each must be added on its own terms, with its date, scope and source.
 
-For the chronology, see the [Action Log](/action-log). For government decisions, original release pages and selected correspondence, see [Downloads & Resources](/resources). For the project's interpretive argument, see [The Illusion of Democratic Oversight](/democratic-illusion); that earlier essay is being reviewed against the current record.
+For the chronology, see the [Action Log](/action-log). For government decisions, original release pages and selected correspondence, see [Downloads & Resources](/resources). For the project's interpretive argument, see [The Illusion of Democratic Oversight](/democratic-illusion); that essay has been revised against the current record.
 
 **The purpose is to preserve the distance between a concern being received, a decision being made, and the concern actually being examined.**
