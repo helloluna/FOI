@@ -11,7 +11,7 @@ _Last revised: 30 November 2026._
 
 The earlier page, titled “Systemic Resource Starvation (2002–2025)”, treated a mixture of case counts, timing measures, budget numbers and staffing figures as proof of deliberate underfunding. This revision replaces that table with source-specific, reproducible measures. The long historical record remains relevant, but the most complete directly comparable series rebuilt here is 2020/21–2024/25, with a separate 2025/26 transition update. Earlier annual reports remain available in [Resources](/resources).
 
-**Principal finding:** The OIC's own reports document a persistent capacity and timeliness problem. In 2020/21–2024/25 the year-end pending caseload nearly doubled and the mean age of unresolved reviews increased by approximately 90%, even as real expenditure increased. In 2025/26 the published count of valid new reviews rose sharply and valid finalisations fell. These are documented outcomes. They are not, by themselves, proof of the intentions of funding decision-makers.
+**Principal finding:** The OIC's own reports document a persistent capacity and timeliness problem. In 2020/21–2024/25 the year-end pending caseload nearly doubled and the mean age of unresolved reviews increased by approximately 90%, even as real expenditure increased. In 2025/26, valid receipts rose to 316 and finalisations fell to 102; 416 valid reviews were on hand at year end, while the mean and median age of that stock declined. The stock and the age measures must be read together. These are documented outcomes. They are not, by themselves, proof of the intentions of funding decision-makers.
 
 ## 1. Measurement and source discipline
 
@@ -121,18 +121,47 @@ Sources: [2023/24 annual report](/resources/oic-annual-report-2023-2024.pdf), Fi
 
 On 1 July 2025 the new Office of the Information Commissioner was established under the Information Commissioner Act 2024, supporting both information-access and privacy functions. See the [OIC institutional overview](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/about-the-office-of-the-information-commissioner). The transition matters when comparing spending, personnel, efficiency indicators and performance.
 
-The 2025/26 annual report's Part 2, Tables 9–10 (pp. 43 and 45), reports:
+The two parts of the 2025/26 annual report now provide both the flow and stock figures. The archive has directly inspected the supplied Part 1 PDF, including the rendered pages for the reported counts and age distributions.
 
-| Financial year | Valid received | Invalid received | Valid finalised | Clearance ratio | Valid flow gap |
-|---|---:|---:|---:|---:|---:|
-| 2024/25 | 182 | 19 | 170 | 93.4% | +12 |
-| 2025/26 | 316 | 53 | 102 | 32.3% | +214 |
+| Financial year | Valid received | Valid finalised | Clearance ratio | Valid flow gap | Pending at 30 June | Mean pending age | Median pending age |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2024/25 | 182 | 170 | 93.4% | +12 | 197 (chart); 198 (narrative) | 388 days | 276 days (opening 2025/26) |
+| 2025/26 | 316 | 102 | 32.3% | +214 | 416 | 321 days | 209 days |
 
-Sources: [2024/25 annual report](/resources/oic-annual-report-2024-2025.pdf), Table 1, p. 109; [2025/26 annual report, Part 2, tabled paper 1494](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211494c660e28a5a9e5b81648258e7500329450/%24file/tp-1494.pdf), Tables 9–10. Valid new applications increased 73.6%, while valid finalisations decreased 40.0%. This is a major worsening in the annual flow balance, subject to the reporting definitions. The 369 total includes 53 invalid applications; it is not the number of valid section 65 reviews.
+Sources: [2024/25 annual report](/resources/oic-annual-report-2024-2025.pdf), pp. 27–28 and Table 1, p. 109; [2025/26 Annual Report Part 1 (PDF)](https://www.wa.gov.au/system/files/2026-09/oic-annual-report-2025-2026-part-1.pdf), pp. 37–39, Tables 3–6 and Figure 2; [2025/26 Annual Report Part 2, tabled paper 1494](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211494c660e28a5a9e5b81648258e7500329450/%24file/tp-1494.pdf), Tables 9–10, pp. 43 and 45. Valid applications increased 73.6%, and valid finalisations decreased 40.0%. The 2025/26 pending stock grew by 219 (+111.2%) against the prior chart count of 197, or by 218 (+110.1%) against the prior narrative count of 198. Neither prior count plus the flow gap of 214 equals 416. The remaining difference of four or five reviews is not explained by these aggregate figures; the published stock is retained without an invented reconciliation.
 
-The 102 finalisations included 74 informally resolved matters, 13 published decisions (6 confirmed, 3 varied and 4 set aside/substituted) and 15 decisions under s.67(1)(b). This describes dispositions, not how many applicants received documents. It also records substantive activity despite the throughput decline.
+Part 1, Tables 3 and 4, also reports 450 applications/requests received across the broader categories and 204 finalised. The 450 includes 316 valid external reviews, 58 applications under s.66(6), 54 informal/invalid applications, 16 out-of-time applications and six time-limit applications under s.13. Part 2, Table 9, separately reports 369 (316 valid, 53 invalid). Those are different reporting groupings, and the informal/invalid count differs by one; neither 450 nor 369 is the valid-receipt denominator. The source does not reconcile the one-count difference.
 
-**No 30 June 2026 backlog, pending mean age or finalisation-age distribution is inserted here.** The official annual-report register lists Part 1 and Part 2 for 2025/26; only Part 2's detailed figures were accessible in this review. Those further values must be transcribed from Part 1 before adding them to the series. A flow gap is not a verified closing stock.
+### A younger but much larger queue
+
+| Metric | 2024/25 | 2025/26 |
+|---|---:|---:|
+| Year-end valid pending stock | 197–198 | 416 |
+| Mean pending age | 388 days | 321 days |
+| Median pending age | 276 days (opening 2025/26) | 209 days |
+| Pending under six months | 35.3% | 45.2% |
+| Pending over 12 months | 39.4% | 31.5% |
+| Estimated number pending over 12 months | approximately 78 | approximately 131 |
+| Finalised over 12 months | 41.8% | 51.0% |
+| Estimated number finalised over 12 months | approximately 71 | approximately 52 |
+
+Source: [2025/26 Annual Report Part 1 (PDF)](https://www.wa.gov.au/system/files/2026-09/oic-annual-report-2025-2026-part-1.pdf), p. 39, Figure 2 and Tables 5–6, with year-end stock from p. 37 and the earlier annual report. The five historical percentages in Tables 5 and 6 corroborate the older-than-12-month columns in section 3. Estimated counts are calculated from the reported rounded percentages and total valid stock/finalisations; they are not independent published headcounts.
+
+The report describes a 24% decrease in median pending age and a 17% decrease in mean pending age, and attributes progress to work on older and complex matters as well as early resolution of suitable new matters. These reductions are real characteristics of the year-end stock, not measured reductions in the duration of a completed external review. The influx of new cases changes the age composition of the stock. A falling proportion older than 12 months is consistent with an increasing absolute number of older matters when the total queue more than doubles. Likewise, a higher proportion of finalised matters older than 12 months does not necessarily mean more old matters were resolved in absolute terms.
+
+The published median and mean therefore establish neither a faster experience for every applicant nor an absence of progress. Longitudinal cohort measures, time to allocation and time to disposition would be needed to assess individual waiting experience more fully.
+
+### Outcomes and reporting differences
+
+Part 2, Table 10, classifies the 102 valid finalisations as 74 informally resolved, six confirmed, three varied, four set aside/substituted, and 15 decisions under s.67(1)(b). Part 1, pp. 9 and 44, refers instead to 12 published external review decisions; its summary says 90 resolved informally. These labels and counts are not assumed to be equivalent to the Part 2 statutory disposition categories. The reported difference is preserved, not reconciled by inventing an explanation.
+
+Part 1, p. 38, Figure 1, also records 27 additional-access outcomes, 26 additional-agency-action outcomes, six scope reductions and 54 no-material-change outcomes, noting that more than one benefit may be recorded for a matter. These counts are evidence of actual outcomes, not mutually exclusive case categories.
+
+### Upstream demand and the office's response
+
+Part 1, pp. 40–43, identifies rising caseload complexity, more repeat applicants, an increase in pre-internal-review applications under s.66(6) (16 to 58), and an increase in valid reviews of deemed agency decisions (24 of 182 to 66 of 316). It also discusses AI-assisted material, including both accessibility benefits and added work where submissions are lengthy or inaccurate. These are the regulator's reported observations, not a quantified causal attribution of the backlog.
+
+The deemed-decision share rose from 13.2% to 20.9%. This is a particularly relevant upstream measure: delayed agency decisions can generate further demand for external review. The office also reports introducing the Queue Management Policy in January 2026, dividing review work into priority and legacy streams, reviewing process bottlenecks and introducing a new application form on 30 June 2026. The archive records these changes as substantive operational steps; their impact requires follow-up data.
 
 Two dated parliamentary snapshots independently demonstrate the scale of the queue:
 
@@ -157,6 +186,23 @@ The [WA 2026/27 Budget Paper No. 2, vol. 1, pp. 114–115](https://www.parliamen
 
 The 2026/27 FOI cost target is 10.0% lower than the 2025/26 estimated actual, but 9.4% above the recast 2024/25 actual, in nominal dollars. Whole-office spending cannot be equated to FOI resources after the privacy expansion. The 2026/27 target is not realised expenditure. The budget states that the transition affected external review finalisations and advisory services; it introduces a combined efficiency measure for FOI review and advice. Neither that measure nor shared-service FTE can be treated as reviewer-only productivity. The financial-year inflation series above ends in 2024/25; these forward estimates are deliberately not mixed into it.
 
+### Actual 2025/26 finances and staffing: the annual report supersedes the estimate
+
+| Whole-office measure (nominal AUD) | 2025/26 original annual estimate | 2025/26 audited actual |
+|---|---:|---:|
+| Total cost of services | $7,321,000 | $5,209,494 |
+| Employee benefits expense | $5,610,000 | $3,526,419 |
+| Service appropriation | $6,460,000 | $6,460,000 |
+| Surplus / (deficit) | ($239,000) | $1,928,729 |
+
+Source: [2025/26 Annual Report Part 1 (PDF)](https://www.wa.gov.au/system/files/2026-09/oic-annual-report-2025-2026-part-1.pdf), Statement of Comprehensive Income, p. 62; variance statement, p. 81; variance explanations, p. 84. Actual costs were $2,111,506 (28.8%) below the original estimate, of which $2,083,581 was the employee-benefits variance. The agency attributes the latter to new positions remaining unfilled longer than anticipated. The notes also record deferred procurement of the case-management and electronic document and records-management system. The $7.093m in the 2026/27 budget is an earlier estimated actual, not the audited $5.209m outturn. Service appropriation matched the original estimate. A budget allocation is not the same as deployed staffing or actual expenditure.
+
+The actual $5.209m is a whole-office number covering the expanded functions; this report's statement does not establish an actual standalone FOI cost of $4.626m or a reviewer-only FTE. Substantive privacy complaint investigation began on 1 July 2026 (Part 1, p. 53–54). The 2025/26 figures include preparations for that function.
+
+Part 1, Table 10, p. 87, reports a year-end staff headcount of 19 at 30 June 2025 (10 full-time permanent, 3 full-time contract, 3 part-time permanent, 3 part-time contract) and 24 at 30 June 2026 (14, 6, 2, 2 respectively). These are headcounts, not annual-average FTE. They cannot be combined with the earlier part-time-FTE/secondment profile or the budget's shared-service FTE as a single staffing series.
+
+The documented variance and new operating model are important counterevidence to any simplistic interpretation of the 2025/26 throughput decline as a funding cut. They do not establish that every operational difficulty has been resolved.
+
 ## 6. Does the record support a resource-starvation hypothesis?
 
 The [2023/24 annual report](/resources/oic-annual-report-2023-2024.pdf) explicitly links ongoing timeliness problems to backlog and resources. Its operational discussion also identifies staff movement and diversion to other essential work, including consultation on privacy legislation, and notes external contributors such as case complexity and procedural fairness. The [2024/25 annual report](/resources/oic-annual-report-2024-2025.pdf) records additional process work, increased review closures and continuing backlog. The OIC's current [external review guidance](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/review-of-agency-decisions-office-of-the-information-commissioner) acknowledges the backlog and links prioritisation to its [Queue Management Policy](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-manuals-and-guides-office-of-the-information-commissioner).
@@ -172,7 +218,9 @@ The central public-interest question remains: when the remedy is delayed, what i
 ## 7. Reproducible data and limitations
 
 - [2020/21–2024/25 review and resourcing dataset (CSV)](/resources/OIC_review_and_resourcing_2020-2025.csv) — includes chart inputs, separate age distributions, exact financial figures, original quarterly CPI indices, formula outputs and source notes.
-- [2024/25–2025/26 valid external review flow comparison (CSV)](/resources/OIC_review_flows_2024-2026.csv) — excludes invalid reviews from the clearance calculation and leaves the unverified year-end stock out.
-- [Official OIC annual report register](https://www.wa.gov.au/government/publications/annual-reports-office-of-the-information-commissioner) — includes the two-part 2025/26 report and earlier reports. Existing PDF mirrors are indexed in [Resources](/resources).
+- [2024/25–2025/26 valid external review flow comparison (CSV)](/resources/OIC_review_flows_2024-2026.csv) — excludes invalid reviews from clearance calculations and now includes verified pending stock, age distributions, reported count differences and estimated older-case counts.
+- [2025/26 Annual Report Part 1 (PDF)](https://www.wa.gov.au/system/files/2026-09/oic-annual-report-2025-2026-part-1.pdf) — directly inspected copy supplied from the official source; pp. 37–43, 62, 81, 84 and 87.
+- [2025/26 Annual Report Part 2, tabled paper 1494](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211494c660e28a5a9e5b81648258e7500329450/%24file/tp-1494.pdf) — agency-level receipt and disposition data; Tables 9–10.
+- [Official OIC annual report register](https://www.wa.gov.au/government/publications/annual-reports-office-of-the-information-commissioner) — existing earlier PDF mirrors are indexed in [Resources](/resources).
 
-This is a selected, source-audited reconstruction, not a completed annual census for every year since 2002. The data were checked against accessible official PDF text and tables. PDF page-image retrieval was unavailable for the cited reports in this review, so the graphical and text-transcription discrepancies should be independently checked against the original page images. Part 1 of the 2025/26 report and the full pre-2020 consistent annual series remain explicit verification tasks. The previous page survives in Git history.
+This is a selected, source-audited reconstruction, not a completed annual census for every year since 2002. The 2025/26 Part 1 PDF was directly inspected; key stock, age and financial pages were rendered and visually checked. Earlier reports and Part 2 were assessed using available text and tables; earlier chart transcriptions still warrant page-image review. A complete pre-2020 consistent annual series remains a separate verification task. The 2025/26 whole-office nominal actuals are not added to the pre-transition CPI-adjusted series because of the change in scope; actual FOI-specific service cost is not established by the total. The previous page survives in Git history.

@@ -72,9 +72,9 @@ The dates above identify the latest confirmed events in the records examined; th
 - [Official Claims vs. Reality](/contradictions) — compares official statements with records obtained through the archive.
 - [Legislative Timeline — Reform, Powers & Accountability (2001–2026)](/legislative-timeline) — a source-linked chronology, including the proposed 2026 inspector and reporting reforms.
 - [The Illusion of Democratic Oversight](/democratic-illusion) — a philosophical argument about procedural closure, substantive accountability and the limits of civic participation.
-- [WA OIC: Review Capacity, Backlog & Resourcing](/oic-starvation) — source-audited case-flow and inflation-adjusted resource analysis, with a separate 2025/26 transition update.
+- [WA OIC: Review Capacity, Backlog & Resourcing](/oic-starvation) — source-audited case flows, age, real resources and the 2025/26 transition, including 416 valid pending reviews at year end.
 
-**Editorial note:** The Oversight Matrix, Official Claims vs. Reality, The Illusion of Democratic Oversight, Legislative Timeline and OIC resourcing analysis have been revised against the current evidence. The quantitative reconstruction is selective; the full pre-2020 comparable series and 2025/26 Part 1 metrics still require verification. The original About statement is preserved as a historical author statement. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
+**Editorial note:** The Oversight Matrix, Official Claims vs. Reality, The Illusion of Democratic Oversight, Legislative Timeline and OIC resourcing analysis have been revised against the current evidence. The quantitative reconstruction is selective; the 2025/26 Part 1 report has now been checked and the year-end stock and age measures added. The full pre-2020 comparable series still requires verification. The original About statement is preserved as a historical author statement. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
 
 ---
 
