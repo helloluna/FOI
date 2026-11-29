@@ -58,8 +58,8 @@ The dates above identify the latest confirmed events in the records examined; th
 ### Administrative oversight
 
 - **OIC:** The first external review has concluded. OIC now publishes a [Queue Management Policy and review guidance](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-manuals-and-guides-office-of-the-information-commissioner); its 2025 correspondence is a historical record of the earlier arrangements.
-- **Ombudsman:** The individual DPIRD complaint was declined on 20 November 2026, with the section 18(1)(c) basis clarified on 25 November. This was not a substantive finding about DI administration.
-- **Service complaint:** Submitted on 25 November concerning earlier procedural advice; automated receipt recorded.
+- **Ombudsman:** The individual DPIRD complaint was [declined on 20 November 2026](/resources/Ombudsman_2026-11-20_Investigation_Declined.txt), with the section 18(1)(c) basis [clarified on 25 November](/resources/Ombudsman_2026-11-20_25_Clarification.txt). This was not a substantive finding about DI administration.
+- **Service complaint:** [Submitted on 25 November](/resources/Ombudsman_2026-11-25_Service_Complaint.txt) concerning earlier procedural advice; automated receipt recorded.
 - **Systemic investigation suggestion:** Submitted separately on 25 November under the Ombudsman's [public invitation](https://ombudsman.wa.gov.au/about-us/news-and-events/lifting-veil-our-new-investigation-standards). No topic-selection outcome is yet recorded.
 
 → Follow the [Action Log](/action-log) for the full chronology and [Resources](/resources) for the source register.
@@ -105,4 +105,4 @@ The evidence is allowed to change the argument.
 
 ---
 
-_Last updated: 25 November 2026_
+_Last updated: 30 November 2026_
