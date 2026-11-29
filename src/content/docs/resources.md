@@ -18,6 +18,18 @@ Each document is a structural artifact:
 
 ## 2026 Source Update
 
+### Legislative reform: official public sources
+
+- [Animal Welfare Amendment Bill 2026 — official progress (Bill No. 95)](https://www.parliament.wa.gov.au/parliament/bills.nsf/BillProgressPopup?ParentUNID=D3DED48ED2747AB448258EB9001713D5&openForm=).
+- [Animal Welfare Amendment Bill 2026 — explanatory memorandum (tabled paper 1864, 25 November 2026)](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211864cb1f620e876a729dd48258ebb0018c6eb/%24file/tp-1864.pdf).
+- [Government media statement, 25 November 2026](https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Major-reforms-to-strengthen-animal-welfare-protections-in-WA-20261125).
+- [DPIRD reform history and current Bill information](https://www.dpird.wa.gov.au/businesses/animal-welfare-businesses/reforming-our-animal-welfare-laws/).
+- [Legislative Council — current inquiries](https://www.parliament.wa.gov.au/parliament/commit.nsf/webInquiriesCouncilCurrent).
+- [Question on Notice 383 — 2020 review recommendation status, 16 September 2025](https://www.parliament.wa.gov.au/parliament/pquest.nsf/viewLCPQuestByDate/CFDAE95E1237734D48258CE400273D4A).
+- [Chief Animal Protection Officer Bill 2025 — second reading speech](https://www.parliament.wa.gov.au/hansard/daily/uh/2025-09-18/7).
+
+See [Legislative Timeline](/legislative-timeline) for the historical sources, proposed legislative changes and commencement distinctions. These official links are external sources; no new PDF mirrors are included in this batch.
+
 For a source-linked map of the institutions, observed responses and remaining questions, see the [Oversight Matrix](/oversight-matrix).
 
 _Last updated: 30 November 2026._
