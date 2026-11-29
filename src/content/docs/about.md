@@ -6,6 +6,8 @@ description: Method and philosophy of this archive — why it exists, and how it
 # About unseenbeings  
 *Written on: September 2025*
 
+**Historical author statement:** This page preserves the project's original philosophical and ethical framing. Some of its empirical claims and institutional interpretations have since been narrowed or corrected by later disclosures. For the current argument and evidence, read [The Illusion of Democratic Oversight](/democratic-illusion), [Official Claims vs. Reality](/contradictions), and the [Oversight Matrix](/oversight-matrix). The original statement below is retained as an historical record, not as the archive's current findings.
+
 > This page is not written in the voice of neutrality.
 > It is a record of method and philosophy: how and why this archive exists.
 

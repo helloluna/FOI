@@ -71,10 +71,10 @@ The dates above identify the latest confirmed events in the records examined; th
 - [Oversight Matrix](/oversight-matrix) — a current, evidence-linked map of institutional mandates, access thresholds, observed responses and unresolved questions.
 - [Official Claims vs. Reality](/contradictions) — compares official statements with records obtained through the archive.
 - [25 Years of Legislative Theatre](/legislative-timeline) — a historical interpretation of reform, implementation and oversight.
-- [The Illusion of Democratic Oversight](/democratic-illusion) — the archive's broader institutional and philosophical argument.
+- [The Illusion of Democratic Oversight](/democratic-illusion) — a philosophical argument about procedural closure, substantive accountability and the limits of civic participation.
 - [WA OIC: Systemic Resource Starvation (2002–2025)](/oic-starvation) — historical analysis of resourcing and review performance.
 
-**Editorial note:** Apart from the new Oversight Matrix and the revised Official Claims vs. Reality page, the remaining longer analytical pages predate the September 2026 final decision and several later disclosures. They are retained as earlier analysis pending a detailed source and calculation review. Where their conclusions conflict with the updated Action Log, the scope-qualified findings in the current record take precedence. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
+**Editorial note:** The Oversight Matrix, Official Claims vs. Reality and The Illusion of Democratic Oversight have been revised against the current evidence. The remaining longer historical and quantitative analyses predate the September 2026 final decision and several later disclosures. They are retained as earlier analysis pending a detailed source and calculation review. Where their conclusions conflict with the updated Action Log, the scope-qualified findings in the current record take precedence. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
 
 ---
 
