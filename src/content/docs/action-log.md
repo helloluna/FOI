@@ -7,7 +7,7 @@ description: Timeline of FOI cycles, institutional nonresponse, and structural m
 
 # Action Log – WA Animal Welfare Transparency  
 **Maintained by Hanyu Liu**  
-_Last updated: 29 November 2026_
+_Last updated: 30 November 2026_
 
 This is a structural record — not of what was achieved,  
 but of what was attempted, requested, refused, and left undocumented.
@@ -19,7 +19,7 @@ This log preserves that cycle,
 
 **How to read symbols:** `✓` disclosed or confirmed · `~` procedural step or pending · `∅` documents not found or assessed as nonexistent within the stated scope · `✖` access withheld or a request declined.
 
-**Evidence note (November 2026):** The original chronology is retained where possible. A section 26 decision is not proof that the underlying activity never occurred; an exemption is not a finding of nonexistence. Dates in the new entries are the latest confirmed events in the records examined, not predictions of the current outcome. The September OIC decision note, the April and June FOI4 decisions and the 115-page FOI4 release are linked to their archival PDF copies. Other newly received documents are identified by date and reference while their publication copies are checked for personal information and restrictions. See [Resources](/resources).
+**Evidence note (November 2026):** The original chronology is retained where possible. A section 26 decision is not proof that the underlying activity never occurred; an exemption is not a finding of nonexistence. Dates in the new entries are the latest confirmed events in the records examined, not predictions of the current outcome. The September OIC decision note, the April and June FOI4 decisions and the 115-page FOI4 release are linked to their archival PDF copies. Selected routine OIC correspondence and the applicant's systemic investigation suggestion are linked to archival email transcripts. Other newly received documents are identified by date and reference while their publication copies are checked for personal information and restrictions. See [Resources](/resources).
 
 ---
 
@@ -104,13 +104,13 @@ Aggregate DI inspection counts, summaries of inspection outcomes, and internal e
 | 20 Nov 2026 | ✖ Ombudsman declines to investigate the individual complaint; explanation concerns direct personal impact | Ombudsman decision email, 20 November |
 | 25 Nov 2026 | ✓ Ombudsman clarifies that the decision was made under section 18(1)(c) of the Parliamentary Commissioner Act 1971 (insufficient personal interest); confirms the distinction between the FOI dispute and underlying administration was understood | Ombudsman clarification email, 25 November |
 | 25 Nov 2026 | ~ Separate service complaint submitted concerning adequacy of the earlier procedural advice; automated receipt received | Applicant's service complaint and acknowledgment, 25 November; [published feedback procedure](https://ombudsman.wa.gov.au/about-us/about/feedback) |
-| 25 Nov 2026 | ~ Separate systemic investigation topic suggestion submitted under the Ombudsman's public invitation | Applicant's suggestion, 25 November; [published invitation, 16 June 2026](https://ombudsman.wa.gov.au/about-us/news-and-events/lifting-veil-our-new-investigation-standards) |
+| 25 Nov 2026 | ~ Separate systemic investigation topic suggestion submitted under the Ombudsman's public invitation | [Applicant's suggestion (email transcript)](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt); [published invitation, 16 June 2026](https://ombudsman.wa.gov.au/about-us/news-and-events/lifting-veil-our-new-investigation-standards) |
 
 The clarification describes the use of complaints to identify trends for systemic investigations. It does not confirm that the DI issue itself has undergone an individual topic-selection assessment. A public invitation to suggest topics is distinct from a right to require an investigation.
 
 **Structural question — Accountability:** The 2025 correspondence did not promise an investigation after FOI review. In 2026 the Ombudsman assessed the underlying complaint and declined it for insufficient personal interest. No substantive determination of the adequacy of DI administration is recorded in those responses. The separate service complaint concerns the handling of the applicant's correspondence; the systemic suggestion concerns DPIRD. Neither is recorded as an investigation commenced.
 
-New correspondence is summarised here; the full publication copies have not yet been added to the public resource directory.
+The applicant's systemic investigation topic suggestion is linked to its source text. The Ombudsman's individual complaint decision and clarification are summarised here; full publication copies have not yet been added to the public resource directory.
 
 ---
 
@@ -142,7 +142,7 @@ Documents relating to AWAC consideration of DI oversight, internal assessment of
 - The applicant disputes the adequacy and scope of the searches. These objections are not findings that the searches were unreasonable.
 - FOI4 subsequently disclosed [Appointment and designation templates](/resources/FOI2025-059_Release_01_Appointment_Templates.pdf) and training material under the broader DI/GI framework ([Animal Welfare 2020 training material](/resources/FOI2025-059_Release_04_Animal_Welfare_Training.pdf), [The Regulatory Role training material](/resources/FOI2025-059_Release_06_Regulatory_Role_Training.pdf)); FOI5 disclosed a general-inspector training report and AWAC annual reports for 2022 and 2023. Those disclosures must be considered alongside the earlier scope-specific refusals.
 - The FOI4 release includes [search forms concerning the second application](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=19) (Documents 8–10, original packet pp. 24–32). One form records that documents were excluded because they did not refer specifically to DIs; another refers to AWAC's inspector training report while recording that the relevant consideration was not distinct from general inspectors. These are the agency officers' recorded search comments, not an independent finding that the searches were sufficient.
-- On 15 September 2026 OIC invited the applicant to reconsider continuing ER2 and ER3 following the FOI1 decision. The applicant confirmed that both should continue. On 16 September OIC advised that no further submissions were required at that time.
+- On 15 September 2026 OIC invited the applicant to reconsider continuing ER2 and ER3 following the FOI1 decision. The applicant confirmed that both should continue. On 16 September OIC advised that no further submissions were required at that time. See [the 15–16 September email exchange](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt).
 
 **Structural question — Process vacuum:** Are the management procedures, risk controls and advisory arrangements relevant to DI activity adequate, including where they sit within the broader General Inspector framework? The FOI2 refusals alone do not establish that no such controls exist in any form.
 
@@ -175,9 +175,9 @@ Specified ministerial and parliamentary briefing documents, communications with 
 **What was revealed:**
 - DPIRD's initial and internal review decisions maintained that documents within the specified scope were not identified.
 - The 13 October 2025 decision (paragraphs 23–27) states that DIs are a subclass of General Inspectors, that outcome data is not recorded according to whether GI or DI powers were required, and that DPIRD does not have a separate DI-specific regulatory framework, risk assessments or internal compliance reports.
-- On 14 July 2026 the OIC advised that ER3 had been allocated to a review officer. On 15 July the applicant submitted further arguments about the searches and scope assessment, drawing on [search records disclosed through FOI4](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) (Documents 2–7, original packet pp. 6–23). These arguments remain submissions, not findings by the OIC.
+- On 14 July 2026 the OIC advised that ER3 had been allocated to a review officer. On 15 July the applicant submitted further arguments about the searches and scope assessment, drawing on [search records disclosed through FOI4](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) (Documents 2–7, original packet pp. 6–23). These arguments remain submissions, not findings by the OIC. See [the 14–15 July procedural extracts](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt).
 - Document 2 records 53 results in an Objective workspace and 31 in OneDrive; Document 5 records 57 results. The forms classify the located records as outside scope. These figures are search hits, not necessarily distinct documents or proof of responsive records. Document 7 states that its author restricted the search to the third category of the request. See [Document 2](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1), [Document 5](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=9) and [Document 7](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=15). The adequacy of the overall searches remains a matter for ER3.
-- On 15–16 September 2026 the applicant confirmed continuation of ER3 alongside ER2, and OIC indicated no further submission was required at that time.
+- On 15–16 September 2026 the applicant confirmed continuation of ER3 alongside ER2, and OIC indicated no further submission was required at that time. See [the email exchange](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt).
 
 **Structural question — Accountability vacuum:** What records enable the relevant decision-makers to assess and respond to risks and outcomes of the DI function? The refusals do not establish that no ministerial or departmental oversight of any kind occurred.
 
@@ -205,7 +205,7 @@ Specified ministerial and parliamentary briefing documents, communications with 
 | Mar 2026     | ✓ External Review lodged with OIC (ER4) | [ER4 Acknowledge Email](/resources/Er4_ack_email.pdf) |
 | 28 Apr 2026 | ✓ Notice of Decision issued; full and edited access granted to specified documents, with other refusals | [Notice of Decision and document schedule (PDF; redacted)](/resources/FOI2025-059_2026-04-28_Notice_of_Decision.pdf); [115-page disclosure, source index](/resources#foi4-115-page-disclosure) |
 | 26 Jun 2026 | ∅ / ✖ Addendum after further searches: one additional in-scope document identified and refused under the Cabinet exemption; two scope points remain under section 26 | [Addendum Notice of Decision (PDF; redacted)](/resources/FOI2025-059_2026-06-26_Addendum_Notice_of_Decision.pdf) |
-| 26–29 Jun 2026 | ~ Applicant confirms continuation of ER4; OIC acknowledges receipt | Correspondence, 26 and 29 June |
+| 26–29 Jun 2026 | ~ Applicant confirms continuation of ER4; OIC acknowledges receipt | [Continuation and OIC acknowledgment (email transcripts)](/resources/OIC_F2026197_2026-06-26_29_Continuation.txt) |
 
 ### 📝 FOI4 Summary
 
@@ -249,7 +249,7 @@ The 28 April 2026 release packet is preserved in seven files. All 115 released p
 | 8 Mar 2026   | ✓ Follow-up sent re review / search concerns                          | [FOI5 IR Request + Rejection](/resources/Foi5_ir_rejection.pdf) |
 | 10 Mar 2026  | ✖ Ministerial FOI Unit confirms no internal review is available because the original decision was made by the principal officer | [FOI5 IR Request + Rejection](/resources/Foi5_ir_rejection.pdf) |
 | Mar 2026     | ✓ External Review lodged with OIC (ER5) | [ER5 Acknowledge Email](/resources/Er5_ack_email.pdf) |
-| 10 Apr 2026 | ~ OIC external review correspondence issued (F2026202) | OIC correspondence, 10 April |
+| 10 Apr 2026 | ~ OIC external review correspondence issued (F2026202) | [OIC transmission email (transcript)](/resources/OIC_F2026202_2026-04-10_Transmission.txt) |
 
 ### 📝 FOI5 Summary
 
