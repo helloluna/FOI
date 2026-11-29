@@ -104,9 +104,9 @@ The pages below expand each layer — from documented fact to structural analysi
 - 📜 [Action Log](/action-log) — the chronological record of FOI requests, refusals, and institutional silence.  
 - 📂 [Downloads & Resources](/resources) — every document cited in this archive, available for verification.  
 - ⚖️ [Official Claims vs. Reality](/contradictions) — what government statements promised, and what FOI disclosures proved.  
-- 🏛️ [25 Years of Legislative Theatre](/legislative-timeline) — how political language repeated while implementation stood still.  
+- 🏛️ [Legislative Timeline (2001–2026)](/legislative-timeline) — primary-source history of reform, powers and implementation questions.  
 - 🪞 [The Illusion of Democratic Oversight](/democratic-illusion) — the philosophy of how transparency becomes its own disguise.  
-- 📉 [WA OIC: Systemic Resource Starvation (2002–2025)](/oic-starvation) — the data proving deliberate underfunding and collapse.  
+- 📉 [WA OIC: Review Capacity & Resourcing](/oic-starvation) — demand, throughput, age and resources, with source limitations.  
 
 > *The method is simple:*  
 > Record what exists.  

@@ -3,14 +3,13 @@ title: Action Log
 description: Timeline of FOI cycles, institutional nonresponse, and structural meaning.
 ---
 
-🔗 New here? Jump to [FOI Process Flow & Glossary](#-foi-process-flow)
+🔗 New here? Jump to [FOI Process Flow & Glossary](#foi-process-flow)
 
 # Action Log – WA Animal Welfare Transparency  
 **Maintained by Hanyu Liu**  
 _Last updated: 30 November 2026_
 
-This is a structural record — not of what was achieved,  
-but of what was attempted, requested, refused, and left undocumented.
+This is a structural record of what was attempted, requested, disclosed, refused, resolved, and left undocumented.
 
 Each entry is part of a wider cycle:  
 → Legal request → Institutional response or silence → Public memory trace.  
@@ -347,7 +346,7 @@ A latest confirmed position is not a guarantee that no subsequent correspondence
 
 ---
 
-## 🔄 FOI Process Flow
+## FOI Process Flow
 
 **FOI application** → **Agency access decision** (release, edited release, exemption, section 26 refusal or deemed refusal) → **Internal review where available** → **External review by OIC** → **Final access decision**.
 
