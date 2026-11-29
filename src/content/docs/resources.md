@@ -269,7 +269,14 @@ No full private email threads or personal contact details are reproduced. Furthe
 
 ---
 
-## 📘 WA OIC Longitudinal Data (2000–2025)
+## 📘 WA OIC Longitudinal Data (2000–2026)
+
+- [Official annual report register, including 2025/26 Parts 1 and 2](https://www.wa.gov.au/government/publications/annual-reports-office-of-the-information-commissioner).
+- [2025/26 Annual Report Part 2 (tabled paper 1494)](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211494c660e28a5a9e5b81648258e7500329450/%24file/tp-1494.pdf) — valid review application and disposition tables.
+- [WA 2026/27 Budget Paper 2, Volume 1, pp. 114–115](https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-2026-27-state-budget-vol1/%24file/2026-27-wa-state-budget-vol1.pdf) — separate FOI and privacy service costs and FTE.
+- [2020/21–2024/25 review and resourcing dataset (CSV)](/resources/OIC_review_and_resourcing_2020-2025.csv).
+- [2024/25–2025/26 valid external review flows (CSV)](/resources/OIC_review_flows_2024-2026.csv).
+- [OIC Review Capacity, Backlog & Resourcing](/oic-starvation) — methods, figures, source discrepancies and remaining limitations.
 > *Twenty-three years of budget, staffing, and backlog data — the anatomy of systemic starvation.*
 
 ### 🗂 OIC Annual Reports
@@ -277,6 +284,7 @@ No full private email threads or personal contact details are reproduced. Furthe
 ✓ [2001–2002](/resources/oic-annual-report-2001-2002.pdf)  
 ✓ [2002–2003](/resources/oic-annual-report-2002-2003.pdf)  
 ✓ [2003–2004](/resources/oic-annual-report-2003-2004.pdf)  
+✓ [2004–2005](/resources/oic-annual-report-2004-2005.pdf)  
 ✓ [2005–2006](/resources/oic-annual-report-2005-2006.pdf)  
 ✓ [2006–2007](/resources/oic-annual-report-2006-2007.pdf)  
 ✓ [2007–2008](/resources/oic-annual-report-2007-2008.pdf)  
