@@ -79,17 +79,30 @@ The following files reproduce selected original email body text, not reconstruct
 
 For the July ER3 submission, the released agency evidence is separately available in the [FOI4 disclosure index](#foi4-115-page-disclosure). The September OIC final decision note is available as its original PDF above.
 
+### Ombudsman correspondence 2026
+
+The October–November correspondence documents separate administrative complaint, service complaint and topic-suggestion pathways. These are selected archival transcripts of the original email text, with identifying complaint references explicitly marked as removed. The agency replies are limited to the passages explaining the procedural disposition and the clarification of its grounds; full private email threads and attachments are not reproduced.
+
+| Date | Source record | What it documents |
+|---|---|---|
+| 27 Oct and 15 Nov 2026 | [27 October and 15 November — renewed assessment and follow-up](/resources/Ombudsman_2026-10-27_11-15_Renewed_Assessment.txt) | Request for assessment of DPIRD administration, not reconsideration of the OIC decision; subsequent follow-up |
+| 20 Nov 2026 | [20 November — decision not to investigate](/resources/Ombudsman_2026-11-20_Investigation_Declined.txt) | Individual complaint declined; direct personal impact and own-motion explanation |
+| 20 and 25 Nov 2026 | [20–25 November — clarification of grounds and systemic pathway](/resources/Ombudsman_2026-11-20_25_Clarification.txt) | Applicant's questions and the Ombudsman's clarification of s.18(1)(c), complaint scope and systemic topic selection |
+| 25 Nov 2026 | [25 November — separate service complaint and automated receipt](/resources/Ombudsman_2026-11-25_Service_Complaint.txt) | Applicant's separate service complaint and automated receipt, not a substantive decision |
+| 25 Nov 2026 | [Systemic investigation topic suggestion](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt) | Applicant's own suggestion made in response to the public invitation |
+
+See also the [Parliamentary Commissioner Act 1971 — current versions](https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a572.html) and the [Ombudsman Investigation Standards announcement](https://ombudsman.wa.gov.au/about-us/news-and-events/lifting-veil-our-new-investigation-standards).
+
+The correspondence reviewed includes routine confidentiality footers. The complete originals remain private; the source extracts are limited to the institutional handling of this public-interest complaint. Publication of other correspondence is considered separately. Parliamentary committee evidence is subject to different publication rules; see the [Legislative Council committee FAQs](https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/content/committeefaqs).
+
 ### Primary documents held — publication copies not yet added
 
 | Record | Date | Matter |
 |---|---|---|
 | Full OIC preliminary correspondence and applicant's substantive submissions (selected procedural extracts above) | 14–15 Jul 2026 | ER3 |
 | OIC letter attached to 10 April transmission email | 10 Apr 2026 | ER5 |
-| Renewed administrative complaint and follow-up | 27 Oct and 15 Nov 2026 | Ombudsman — DPIRD |
-| Decision not to investigate and clarification | 20 and 25 Nov 2026 | Ombudsman — DPIRD |
-| Service complaint and automated receipt | 25 Nov 2026 | Ombudsman — procedural advice |
 
-No full private email threads or personal contact details are reproduced. The unpublished Ombudsman correspondence and committee materials remain separate pending publication review; the public topic suggestion is the applicant's own submission. The complete source records are retained privately.
+No full private email threads or personal contact details are reproduced. Further Ombudsman correspondence and parliamentary committee materials remain separate; the published topic suggestion is the applicant's own submission. Complete source records are retained privately.
 
 ---
 
