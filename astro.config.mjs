@@ -25,7 +25,7 @@ export default defineConfig({
           label: 'Context & History',
           items: [
             { label: 'Official Claims vs. Reality', link: '/contradictions' },
-            { label: '25 Years of Legislative Theatre', link: '/legislative-timeline' },
+            { label: 'Legislative Timeline (2001–2026)', link: '/legislative-timeline' },
           ],
         },
         {
