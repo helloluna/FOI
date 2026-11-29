@@ -7,7 +7,7 @@ description: Timeline of FOI cycles, institutional nonresponse, and structural m
 
 # Action Log – WA Animal Welfare Transparency  
 **Maintained by Hanyu Liu**  
-_Last updated: 25 November 2026_
+_Last updated: 29 November 2026_
 
 This is a structural record — not of what was achieved,  
 but of what was attempted, requested, refused, and left undocumented.
@@ -19,7 +19,7 @@ This log preserves that cycle,
 
 **How to read symbols:** `✓` disclosed or confirmed · `~` procedural step or pending · `∅` documents not found or assessed as nonexistent within the stated scope · `✖` access withheld or a request declined.
 
-**Evidence note (November 2026):** The original chronology is retained where possible. A section 26 decision is not proof that the underlying activity never occurred; an exemption is not a finding of nonexistence. Dates in the new entries are the latest confirmed events in the records examined, not predictions of the current outcome. Newly received documents are identified by date and reference while their publication copies are checked for personal information and restrictions. See [Resources](/resources).
+**Evidence note (November 2026):** The original chronology is retained where possible. A section 26 decision is not proof that the underlying activity never occurred; an exemption is not a finding of nonexistence. Dates in the new entries are the latest confirmed events in the records examined, not predictions of the current outcome. The September OIC decision note and the April and June FOI4 decisions are linked to their archival PDF copies. Other newly received documents are identified by date and reference while their publication copies are checked for personal information and restrictions. See [Resources](/resources).
 
 ---
 
@@ -56,7 +56,7 @@ Aggregate DI inspection counts, summaries of inspection outcomes, and internal e
 
 **Structural question — Result vacuum:** How are regulatory results consolidated and assessed? The documented absence concerns specified summary and evaluation records, not all inspection activity or records. The earlier interpretation of the internal review as a direct contradiction between “no records” and “records exist” is superseded by the OIC's distinction between aggregate and individual records.
 
-**Status:** ER1 completed — F2025236, decision D0182026, 7 September 2026. The decision was varied to refusal under section 26 for the entire application. See [OIC published decisions (2026), D0182026](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner), especially paragraphs 6–9, 13–21 and 22–25.
+**Status:** ER1 completed — F2025236, decision D0182026, 7 September 2026. The decision was varied to refusal under section 26 for the entire application. See [D0182026 — decision note (PDF)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf) and [OIC published decisions (2026), D0182026](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner), especially paragraphs 6–9, 13–21 and 22–25.
 
 ---
 
@@ -69,7 +69,7 @@ Aggregate DI inspection counts, summaries of inspection outcomes, and internal e
 | 16 Sep 2025 | OIC confirms **no written case allocation policy** | [Clarification Request](/resources/OIC_Clarification_Requested_Case_Assignment_Protocol.pdf) |
 | 28 Sep 2025 | FOI lodged with OIC itself (re case protocols) | [OIC FOI Application](/resources/oic_foi_application.pdf) |
 | 10 Oct 2025  | ✖ OIC declines FOI request — cites Schedule 2 exemption | [OIC FOI Refusal Letter](/resources/Oic_foi.pdf) |
-| 7 Sep 2026 | ∅ Final external review decision: reasonable searches; requested documents likely never created; decision varied to section 26 refusal for all requested documents | [D0182026 — OIC published decision index](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner) |
+| 7 Sep 2026 | ∅ Final external review decision: reasonable searches; requested documents likely never created; decision varied to section 26 refusal for all requested documents | [D0182026 — decision note (PDF)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf) |
 
 ### 📝 OIC Review Summary
 
@@ -201,8 +201,8 @@ Specified ministerial and parliamentary briefing documents, communications with 
 | 27 Feb 2026  | ✓ Applicant agrees to short extension only to 6 Mar 2026             | [FOI4 IR Extension Chain + Rejection](/resources/Foi4_ir_extension_rejection.pdf) |
 | 6–10 Mar 2026| ✖ DPIRD seeks further IR extension; applicant refuses; agency points applicant to OIC while continuing to “process” the matter | [FOI4 IR Extension Chain + Rejection](/resources/Foi4_ir_extension_rejection.pdf) |
 | Mar 2026     | ✓ External Review lodged with OIC (ER4) | [ER4 Acknowledge Email](/resources/Er4_ack_email.pdf) |
-| 28 Apr 2026 | ✓ Notice of Decision issued; full and edited access granted to specified documents, with other refusals | DPIRD Notice of Decision, FOI2025-059 |
-| 26 Jun 2026 | ∅ / ✖ Addendum after further searches: one additional in-scope document identified and refused under the Cabinet exemption; two scope points remain under section 26 | DPIRD Addendum Notice of Decision, FOI2025-059 |
+| 28 Apr 2026 | ✓ Notice of Decision issued; full and edited access granted to specified documents, with other refusals | [Notice of Decision and document schedule (PDF; redacted)](/resources/FOI2025-059_2026-04-28_Notice_of_Decision.pdf) |
+| 26 Jun 2026 | ∅ / ✖ Addendum after further searches: one additional in-scope document identified and refused under the Cabinet exemption; two scope points remain under section 26 | [Addendum Notice of Decision (PDF; redacted)](/resources/FOI2025-059_2026-06-26_Addendum_Notice_of_Decision.pdf) |
 | 26–29 Jun 2026 | ~ Applicant confirms continuation of ER4; OIC acknowledges receipt | Correspondence, 26 and 29 June |
 
 ### 📝 FOI4 Summary

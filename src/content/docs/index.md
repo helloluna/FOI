@@ -51,7 +51,7 @@ She keeps the documents, including those that challenge her initial interpretati
 | FOI4 — Administrative infrastructure and assurance gaps | Appointment, training, recordkeeping and FOI search material disclosed in April; June addendum identifies an additional financial document withheld under the Cabinet exemption. | ER4 continuation confirmed 26–29 Jun 2026. |
 | FOI5 — Ministerial oversight | AWAC annual reports for 2022 and 2023 and a general-inspector training report disclosed; four briefing/drafting documents withheld under Cabinet exemption. | ER5 correspondence issued 10 Apr 2026. |
 
-The final FOI1 decision is published as *Re MW2 and Department of Primary Industries and Regional Development* [2026] WAICmr 18, D0182026 (7 September 2026). See the [OIC official decision index](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner).
+The final FOI1 decision is published as *Re MW2 and Department of Primary Industries and Regional Development* [2026] WAICmr 18, D0182026 (7 September 2026). Read the [original decision note (PDF)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf) or consult the [OIC official decision index](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner).
 
 The dates above identify the latest confirmed events in the records examined; they do not guarantee that an unresolved review remains in exactly the same position today.
 
