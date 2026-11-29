@@ -74,7 +74,7 @@ The dates above identify the latest confirmed events in the records examined; th
 - [The Illusion of Democratic Oversight](/democratic-illusion) — the archive's broader institutional and philosophical argument.
 - [WA OIC: Systemic Resource Starvation (2002–2025)](/oic-starvation) — historical analysis of resourcing and review performance.
 
-**Editorial note:** Apart from the new Oversight Matrix, the longer analytical pages predate the September 2026 final decision and several later disclosures. They are retained as earlier analysis pending a detailed source and calculation review. Where their conclusions conflict with the updated Action Log, the scope-qualified findings in the current record take precedence. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
+**Editorial note:** Apart from the new Oversight Matrix and the revised Official Claims vs. Reality page, the remaining longer analytical pages predate the September 2026 final decision and several later disclosures. They are retained as earlier analysis pending a detailed source and calculation review. Where their conclusions conflict with the updated Action Log, the scope-qualified findings in the current record take precedence. Motive and systemic design remain interpretive questions, not findings made by the FOI reviewer.
 
 ---
 
