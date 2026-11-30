@@ -9,14 +9,14 @@ description: Evidence-linked comparison of Western Australian animal welfare com
 
 _Last updated: 30 November 2026._
 
-The original 2025 version of this page presented seven contradictions. Subsequent disclosures and the September 2026 external review changed the evidence. This revision preserves the questions but corrects the conclusions that the newer records do not support.
+**The records confirm inspections, training materials and advice to the Minister.** They leave a harder question open. How did the department check whether its Designated Inspector (DI) powers worked?
 
-The comparison is between what the government said, the records actually obtained, and what remains unverified. A **documented inconsistency** is not the same as an **evidentiary gap**. A section 26 access refusal is a finding about specified documents and reasonable searches, not automatically a finding that the underlying activity never took place.
+The 2025 edition identified seven contradictions. Later disclosures and the September 2026 external review changed several conclusions. Each comparison below sets a public commitment beside the records obtained. A section 26 refusal concerns the documents requested and the reasonable searches made for them. On its own, it cannot tell us whether an inspection took place.
 
 | Evidence status | Meaning |
 |---|---|
 | Confirmed | Directly supported by a primary record within its scope. |
-| Evidence gap | The specified records or independent assessment have not been established by the available evidence. |
+| Evidence gap | The available records leave a specific document or independent assessment unverified. |
 | Revised | New evidence contradicts or narrows an earlier archive conclusion. |
 | Unresolved | Further review, examination or verification is needed. |
 
@@ -24,15 +24,15 @@ The comparison is between what the government said, the records actually obtaine
 
 ### Official commitment
 
-The Animal Welfare Advisory Committee's Terms of Reference specify advice to the Minister, including the development and implementation of standards for inspector training and competency assessment (clause 2.1), and annual reporting to the Minister (clause 5.1). Clause 2.3 expressly limits AWAC to advice rather than decisions on administration of regulation or programs. Source: [AWAC Terms of Reference](/resources/Terms_of_Reference_AWAC_WA.pdf).
+The Animal Welfare Advisory Committee (AWAC) advises the Minister on matters including how to develop and implement standards for inspector training and competency assessment (clause 2.1). It must report annually to the Minister (clause 5.1). Clause 2.3 leaves decisions about administering regulations and programs outside its remit. [AWAC Terms of Reference](/resources/Terms_of_Reference_AWAC_WA.pdf).
 
 ### What the records show
 
-- **∅ FOI2:** The September decision and October internal review refused access under section 26 to records within a specified scope, including AWAC records explicitly concerning DI oversight from January 2023, not all AWAC business or all annual reports. The internal review also described the original committee as a non-statutory body whose members' terms had expired on 16 February 2024. See [8 September 2025 decision](/resources/foi2_result.pdf); [2 October 2025 internal review](/resources/ir2.pdf), paragraphs 17–21.
-- **✓ FOI5:** The ministerial decision disclosed AWAC's 2022 and 2023 annual reports and its report on general-inspector training requirements (Documents 2–4; out-of-scope material removed). Four other briefing/drafting documents were withheld under the Cabinet exemption. See [27 February 2026 FOI5 decision and released material](/resources/Foi5_result.pdf), paragraphs 13–18 and document schedule.
-- **~ FOI4:** Released search forms provide further evidence about the scope assessments used for FOI2; they do not determine whether the review should uphold those assessments. See [FOI2 search records, Documents 8–10](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=19).
+- **∅ FOI2.** The September decision and October internal review refused access under section 26. The request covered specified records, including AWAC material explicitly about DI oversight from January 2023. The refusal therefore tells us little about AWAC’s business or annual reporting more broadly. The internal review described the original committee as non-statutory and said members' terms expired on 16 February 2024. [8 September 2025 decision](/resources/foi2_result.pdf) and [2 October 2025 internal review](/resources/ir2.pdf), paragraphs 17–21.
+- **✓ FOI5.** The Minister's office released AWAC's 2022 and 2023 annual reports and its report on training requirements for general inspectors (Documents 2–4, with out-of-scope material removed). It withheld four briefing and drafting documents under the Cabinet exemption. [27 February 2026 FOI5 decision and released material](/resources/Foi5_result.pdf), paragraphs 13–18 and document schedule.
+- **~ FOI4.** The search forms show how officers decided what fell within FOI2. Whether those decisions should stand is a question for review. [FOI2 search records, Documents 8–10](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=19).
 
-**Revised conclusion:** The earlier description of AWAC as a committee with no outputs is contradicted by the released reports. Advice and reporting existed. The question is how the department considered and followed up advice insofar as it related to the DI function, and whether the effectiveness of that advice was assessed. AWAC's advisory status does not itself establish a failure of oversight.
+**Revised conclusion.** The released reports overturn the archive's earlier claim that AWAC produced nothing. The open question is what the department did with advice relevant to designated inspectors and whether it assessed the effect. AWAC's advisory role alone proves no oversight failure.
 
 ## 2. Inspector training: provision versus assurance
 
@@ -48,7 +48,7 @@ The 2023 [DPIRD animal welfare and trespass FAQ](/resources/FAQ-Animal_Welfare_a
 
 The April FOI4 decision also records exemption claims affecting some training assessment material. Refused access is not evidence that the material does not exist. See [28 April 2026 FOI4 decision](/resources/FOI2025-059_2026-04-28_Notice_of_Decision.pdf) and the [disclosure index](/resources#foi4-115-page-disclosure).
 
-**Revised conclusion:** The earlier heading “The Training That Never Was” is withdrawn. The documents establish the existence of training materials and administrative arrangements; they do not establish every inspector's competency, individual completion, the adequacy of DI-specific training or its regulatory effectiveness. The significant gap is assurance of performance, not proof that training never happened.
+**Revised conclusion.** The archive withdraws its earlier heading “The Training That Never Was”. The releases show what training materials and arrangements existed. They leave open who completed the training, what competence each inspector demonstrated and how well the DI-specific training equipped inspectors for the job.
 
 ## 3. The 52 recommendations: commitment, implementation and legislative delay
 

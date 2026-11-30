@@ -3,28 +3,45 @@ title: Action Log
 description: Timeline of FOI cycles, institutional nonresponse, and structural meaning.
 ---
 
-🔗 New here? Jump to [FOI Process Flow & Glossary](#foi-process-flow)
-
-# Action Log – WA Animal Welfare Transparency  
+# Action Log – WA Animal Welfare Transparency
 **Maintained by Hanyu Liu**  
 _Last updated: 1 December 2026_
 
-This is a structural record of what was attempted, requested, disclosed, refused, resolved, and left undocumented.
+Five requests followed the same question through different offices. What does Western Australia record about its animal welfare inspections, and who can act on what those records show?
 
-Each entry is part of a wider cycle:  
-→ Legal request → Institutional response or silence → Public memory trace.  
-This log preserves that cycle,  
-**not as progress — but as accountability.**
+## Find a request
 
-**How to read symbols:** `✓` disclosed or confirmed · `~` procedural step or pending · `∅` documents not found or assessed as nonexistent within the stated scope · `✖` access withheld or a request declined.
+- **[FOI1 · Inspection results](#-cycle-1--foi-on-designated-inspectors-dpird)** — the first external review ended in September 2026.
+- **[FOI2 · Rules and risk](#-cycle-2--foi2-oversight--institutional-risk-blind-spots)** — what guidance and oversight records DPIRD held.
+- **[FOI3 · Briefings and accountability](#-cycle-3--foi3-ministerial-briefings--integrity-channels)** — what records went up the chain and how DPIRD searched.
+- **[FOI4 · Appointment, training and records](#-cycle-4--foi4-administrative-infrastructure--assurance-gaps)** — where the 115 released pages came from.
+- **[FOI5 · Ministerial oversight](#-cycle-5--foi5-ministers-office-oversight-awac--di-governance)** — advice, annual reports and withheld briefings.
 
-**Evidence note (November 2026):** The original chronology is retained where possible. A section 26 decision is not proof that the underlying activity never occurred; an exemption is not a finding of nonexistence. Dates in the new entries are the latest confirmed events in the records examined, not predictions of the current outcome. The September OIC decision note, the April and June FOI4 decisions and the 115-page FOI4 release are linked to their archival PDF copies. Selected OIC and Ombudsman correspondence, including the decision not to investigate, its clarification and the applicant's separate systemic investigation suggestion, is linked to archival email transcripts. Other newly received documents are identified by date and reference while their publication copies are checked for personal information and restrictions. See [Resources](/resources).
+[Ombudsman correspondence](#-oversight-escalation-cycle-1) · [All documents](/resources) · [How FOI works](#foi-process-flow) · [Glossary](#-glossary-of-key-terms)
+
+**Reading the entries.** ✓ Released or confirmed · ~ A step in the process · ∅ Requested documents missing or not found · ✖ Withheld or declined. Section 26 concerns the documents named in an FOI request. The process flow explains what that decision covers.
+
+---
+
+## 🧭 Current Review Stage
+
+| Matter | Latest confirmed position in records examined |
+|---|---|
+| ER1 — F2025236 | Completed 7 September 2026; decision D0182026, section 26 refusal |
+| ER2 — F2025358 | Continuation confirmed 15–16 September 2026 |
+| ER3 — F2025435 | Continuation confirmed 15–16 September 2026 |
+| ER4 — F2026197 | April decision and June addendum; continuation confirmed 26–29 June 2026 |
+| ER5 — F2026202 | OIC correspondence 10 April 2026 |
+| Ombudsman individual DPIRD complaint | Declined 20 November; basis clarified 25 November 2026 |
+| Ombudsman service complaint | Submitted 25 November; automated receipt, outcome not yet recorded |
+| Ombudsman systemic topic suggestion | Submitted 25 November; topic-selection outcome not yet recorded |
+
+Dates show the last event documented in the records reviewed.
 
 ---
 
 ## 🔁 Cycle 1 – FOI on Designated Inspectors (DPIRD)
-*The first record of structural refusal.  
-A formal trace of institutional silence.*
+*How many inspections took place, what did they find and who followed up?*
 
 ### 📅 FOI1 – Timeline of Requests and Responses
 
@@ -45,7 +62,7 @@ A formal trace of institutional silence.*
 ### 📝 FOI1 Summary
 
 **What was asked:**  
-Aggregate DI inspection counts, summaries of inspection outcomes, and internal evaluations, reports or audits of DI capacity, numbers, training and resource allocation, for the period 1 January 2022 to 5 April 2025.
+From 1 January 2022 to 5 April 2025, how many inspections did designated inspectors (DIs) carry out and what did they find? The request also sought evaluations, reports or audits of inspector numbers, capacity, training and resources.
 
 **What the evidence establishes (updated after external review):**
 - Individual inspections took place and related records were identified.
@@ -53,7 +70,7 @@ Aggregate DI inspection counts, summaries of inspection outcomes, and internal e
 - DPIRD told the OIC that the particular evaluations, reports and audits sought had not been undertaken.
 - A new statistics document was compiled from raw data for the applicant. The OIC treated it as a courtesy release, outside the formal FOI decision.
 
-**Structural question — Result vacuum:** How are regulatory results consolidated and assessed? The documented absence concerns specified summary and evaluation records, not all inspection activity or records. The earlier interpretation of the internal review as a direct contradiction between “no records” and “records exist” is superseded by the OIC's distinction between aggregate and individual records.
+**Question still open.** Who pulls together the results of individual inspections and checks what they show? OIC found individual records. Its finding of likely absence concerned the summaries and evaluations named in the request. That distinction corrects the archive’s earlier reading of the internal review.
 
 **Status:** ER1 completed — F2025236, decision D0182026, 7 September 2026. The decision was varied to refusal under section 26 for the entire application. See [D0182026 — decision note (PDF)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf) and [OIC published decisions (2026), D0182026](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner), especially paragraphs 6–9, 13–21 and 22–25.
 
@@ -77,7 +94,7 @@ Aggregate DI inspection counts, summaries of inspection outcomes, and internal e
 - **Update:** OIC now publishes a Queue Management Policy. Its current [FOI manuals and guides](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/foi-manuals-and-guides-office-of-the-information-commissioner) and [review guidance](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/review-of-agency-decisions-office-of-the-information-commissioner) acknowledge the backlog and describe prioritisation. The 2025 correspondence is a historical record, not evidence that no policy exists in 2026.
 - On 7 September 2026 the Information Access Deputy Commissioner completed ER1. Paragraph 19 expressly distinguishes the administrative concerns raised by the applicant from the limited role of the section 26 review; paragraphs 20–21 record that individual inspection material was identified, and that further searches were not required.
 
-**Structural question — Process and remedy:** An external review can resolve the legal access dispute without resolving the underlying question about the adequacy of regulatory management. The completion of ER1 is an important outcome in its own right. It does not establish either that DPIRD's governance was adequate or that it was unlawful.
+**What the review settled.** OIC decided the access request. The quality and lawfulness of DPIRD’s administration remained outside that decision.
 
 ---
 
@@ -214,8 +231,8 @@ Specified ministerial and parliamentary briefing documents, communications with 
 Records relating to appointment, training, recordkeeping, previous FOI searches and financial arrangements. The agreed October 2025 scope included records relating to DIs within the broader GI framework.
 
 **What was revealed:**  
-- The application passed through access and internal review extensions and deemed-refusal procedures before a substantive decision was issued on 28 April 2026.
-- The decision, as recorded in the 26 June addendum (paragraph 8), granted full access to 5 documents and edited access to 18, refused access in full to 2, and identified one publicly available document. Released categories include recordkeeping plan/schedule material, FOI search records, appointment and training material.
+- DPIRD sought extensions at both stages. The applicant applied for internal review when the absence of a decision counted as a refusal. DPIRD issued its decision on 28 April 2026.
+- DPIRD released 5 documents in full and 18 in edited form, withheld 2 in full and identified 1 already public. The release included recordkeeping material, FOI search forms, appointment papers and training materials. See paragraph 8 of the 26 June addendum.
 - The April decision refused three specified scope points under section 26: DI/GI recordkeeping compliance risk assessments or audits, relevant chart-of-accounts or cost centre codes, and the requested budget submissions or internal financial reports.
 - The June addendum records further searches and identifies an additional in-scope financial document (Document 20), refused under the Cabinet and Executive Council exemption. Two scope points remain subject to section 26.
 - The applicant confirmed that the addendum did not resolve the external review. OIC acknowledged that correspondence on 29 June 2026.
@@ -230,7 +247,7 @@ The 28 April 2026 release packet is preserved in seven files. All 115 released p
 - **Training:** [Animal Welfare 2020 training material](/resources/FOI2025-059_Release_04_Animal_Welfare_Training.pdf) (Document 14) and [The Regulatory Role training material](/resources/FOI2025-059_Release_06_Regulatory_Role_Training.pdf) (Document 17), as edited by the agency. These show that training content exists; they do not establish individual completion, operational effectiveness or the adequacy of DI-specific competency assessment.
 - **Retention rules:** [Retention and Disposal Schedule RD2011014](/resources/FOI2025-059_Release_07_Retention_Disposal_Schedule.pdf) (Document 18, excerpts as released), dated August 2011. The legacy schedule contains entries for appointments, animal welfare inspection and enforcement records, and inspector databases. Its current applicability must be verified separately, including any subsequent approved disposal authority. See [original packet pp. 109–111 and 115](/resources/FOI2025-059_Release_07_Retention_Disposal_Schedule.pdf#page=14).
 
-**Structural question — Administrative infrastructure and assurance:** Existing appointment, training and recordkeeping documentation is evidence of administrative infrastructure. It is not, by itself, evidence that those arrangements are effective, adequately resourced or routinely evaluated. A withheld document must not be counted as nonexistent. The decision and addendum do not establish a breach of the State Records Act or an absence of all financial records.
+**Question still open.** Who checks whether these arrangements work, whether inspectors have enough resources and whether the department follows its recordkeeping duties? The release describes the arrangements. The June addendum also confirms that one additional financial record exists and is withheld.
 
 **Status:** ER4 (F2026197) — continuation confirmed 26–29 June 2026; no later determination identified in the records examined.
 
@@ -329,28 +346,11 @@ Ministerial records about DI performance and governance, AWAC annual reports and
 
 ---
 
-## 🧭 Current Review Stage
-
-| Matter | Latest confirmed position in records examined |
-|---|---|
-| ER1 — F2025236 | Completed 7 September 2026; decision D0182026, section 26 refusal |
-| ER2 — F2025358 | Continuation confirmed 15–16 September 2026 |
-| ER3 — F2025435 | Continuation confirmed 15–16 September 2026 |
-| ER4 — F2026197 | April decision and June addendum; continuation confirmed 26–29 June 2026 |
-| ER5 — F2026202 | OIC correspondence 10 April 2026 |
-| Ombudsman individual DPIRD complaint | Declined 20 November; basis clarified 25 November 2026 |
-| Ombudsman service complaint | Submitted 25 November; automated receipt, outcome not yet recorded |
-| Ombudsman systemic topic suggestion | Submitted 25 November; topic-selection outcome not yet recorded |
-
-A latest confirmed position is not a guarantee that no subsequent correspondence exists. New requests and decisions will be added when their records are available.
-
-*This archive is not static. It preserves positive disclosures, refusals and the limits of the conclusions that can be drawn from each.*
-
----
-
 ## FOI Process Flow
 
-**FOI application** → **Agency access decision** (release, edited release, exemption, section 26 refusal or deemed refusal) → **Internal review where available** → **External review by OIC** → **Final access decision**.
+1. **Request records.** The agency can release them in full or in part, withhold them under an exemption, or refuse access under section 26. If the agency misses the legal deadline, that can count as a refusal.
+2. **Ask the agency to reconsider**, where internal review is available.
+3. **Ask OIC for an independent review.** The decision sets out the outcome of the external review under the FOI Act.
 
 A section 26 review addresses the requested existing documents and the agency's searches. The broader administration of a regulatory function is a different question.
 

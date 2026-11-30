@@ -9,38 +9,38 @@ description: A primary-source chronology of Western Australian animal welfare le
 
 _Last revised: 30 November 2026._
 
-This selected chronology traces the animal welfare framework in Western Australia and the recurring questions of inspection capacity, reporting and public assurance. It is not a comprehensive history of every prosecution, regulation or parliamentary debate.
+**WA expanded inspectors’ entry powers in 2023. How did the department know what those powers achieved?** The 2026 access review identified individual inspection records. The requested outcome summaries could not be found. The government's November 2026 Bill proposed further changes and was still before Parliament on 30 November.
 
-The 2025 version, titled “25 Years of Legislative Theatre”, treated later FOI refusals as proof that enforcement and oversight had never existed. The newer evidence does not support that inference. Legislative commitments, enacted law, reported activity and access decisions must be read according to their own dates and scope.
+This chronology follows inspection capacity, reporting and public assurance through selected reforms. The 2025 edition, “25 Years of Legislative Theatre”, read later freedom of information (FOI) refusals as proof that enforcement and oversight had never existed. The records below correct that reading.
 
 | Record type | What it establishes |
 |---|---|
-| Parliamentary statement / announcement | What was said, proposed or reported, not necessarily what was achieved. |
-| Bill / Act / commencement | A proposal, enacted legal framework or date of legal operation respectively. |
-| Administrative or annual report | Reported activity for the specified organisation and period. |
-| FOI decision | Disposition of a specified request, not a retrospective audit of decades of enforcement. |
+| Parliamentary statement / announcement | What ministers or members said, proposed or reported at the time. |
+| Bill / Act / commencement | A Bill proposes a change. An Act puts it into law. Commencement tells us when its provisions take effect. |
+| Administrative or annual report | What an organisation reported doing in a given period. |
+| FOI decision | What happened to a request for particular documents. |
 
 ## 1. 2001–2004: a new legislative framework
 
-**2001 — Animal Welfare Bill.** The earlier debate and proposed reform are preserved in the [2001 Hansard extract](/resources/2001.pdf).
+**2001 — Animal Welfare Bill.** Parliament debated the proposed reform. [2001 Hansard extract](/resources/2001.pdf).
 
-**15 November 2002 — Royal Assent.** The *Animal Welfare Act 2002* (Act No. 33 of 2002) received Royal Assent. Sections 1 and 2 commenced on assent; the remainder commenced on 4 April 2003. Sources: [official Act register](https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a4340.html); [4 April 2003 proclamation, Gazette p. 1023](https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_35585.pdf/%24FILE/Proclamation%20Animal%20Welfare%20Act%202002%20-%20%5B00-00-00%5D.pdf?OpenElement=).
+**15 November 2002 — Royal Assent.** Sections 1 and 2 of the *Animal Welfare Act 2002* (Act No. 33 of 2002) took effect on assent. The rest took effect on 4 April 2003. [official Act register](https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a4340.html) and [4 April 2003 proclamation, Gazette p. 1023](https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_35585.pdf/%24FILE/Proclamation%20Animal%20Welfare%20Act%202002%20-%20%5B00-00-00%5D.pdf?OpenElement=).
 
-**24 January 2004 — expansion of appointments.** The government announced the appointment of the 150th general inspector. Appointees included local government and other government officers and RSPCA personnel. This is evidence of reported appointments, not of 150 full-time dedicated inspectors or their actual deployment. Source: [government media statement](https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/150th-Animal-Welfare-inspector-appointed-20040124).
+**24 January 2004 — expansion of appointments.** The government announced its 150th general inspector. Appointees included local government officers, other government officers and RSPCA personnel. The figure gives no count of full-time inspectors or where they worked. [government media statement](https://www.wa.gov.au/government/media-statements/Gallop%20Labor%20Government/150th-Animal-Welfare-inspector-appointed-20040124).
 
-**Question retained:** How much operational inspection capacity did the expanded appointment framework provide, and how were its outcomes evaluated?
+**Open question.** How much inspection capacity did these appointments add, and how did the government assess the results?
 
 ## 2. 2006–2011: inspectorate capacity, data and restructuring
 
-**2006–2008 — dedicated inspectors.** In an Assembly debate on 23 February 2011, Lisa Baker described the employment of six full-time general inspectors between 2006 and 2008 and the subsequent reduction in dedicated staffing. Her concern related to routine monitoring at livestock facilities. This is a parliamentary account, not an independent census of all persons appointed under the Act. Source: [Hansard, 23 February 2011, p. 1027](https://www.parliament.wa.gov.au/Hansard/hansard.nsf/0/A8B38CD1D7B604234825789500314D29/%24File/A38%20S1%2020110223%20All.pdf); see also the archived [2010 parliamentary extract](/resources/2010_Lisa_Baker.pdf).
+**2006–2008 — dedicated inspectors.** In the Assembly on 23 February 2011, Lisa Baker said six full-time general inspectors had worked between 2006 and 2008. She described a later staffing cut and raised concerns about routine checks at livestock facilities. Her account concerned dedicated staff, a subset of all appointees under the Act. [Hansard, 23 February 2011, p. 1027](https://www.parliament.wa.gov.au/Hansard/hansard.nsf/0/A8B38CD1D7B604234825789500314D29/%24File/A38%20S1%2020110223%20All.pdf) and the archived [2010 parliamentary extract](/resources/2010_Lisa_Baker.pdf).
 
-**22 June 2010 — information not then available.** A parliamentary answer stated that the Department of Local Government was compiling information about complaints, investigations and their outcomes; the requested information for 2008–2010 was not then available. The answer also recorded four livestock welfare investigations underway. Source: [Legislative Council Hansard, 22 June 2010](https://www.parliament.wa.gov.au/Hansard/hansard.nsf/7b5c8f11c849f36648257f4c001a6c0d/a3259cc9b7ae73e44825781d00247b7c/%24File/C38%20S1%2020100622%20All.pdf).
+**22 June 2010 — complaints and investigations.** The Department of Local Government was still compiling the requested figures on complaints, investigations and outcomes for 2008–2010. Its parliamentary answer identified four livestock welfare investigations underway. [Legislative Council Hansard, 22 June 2010](https://www.parliament.wa.gov.au/Hansard/hansard.nsf/7b5c8f11c849f36648257f4c001a6c0d/a3259cc9b7ae73e44825781d00247b7c/%24File/C38%20S1%2020100622%20All.pdf).
 
-The [Department of Local Government Annual Report 2009–2010](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/3812505a0910e4a04c032c5f482577a000065199/%24file/tp2505.pdf), animal welfare section, separately records 128 complaints, two successful general-inspectorate prosecutions and 212 appointed general inspectors across various organisations, with police also empowered under the Act. These records have different scopes and are not necessarily inconsistent. The parliamentary answer shows a limitation on particular historical information; the annual report demonstrates reported enforcement and reporting activity.
+For its own reporting year, the [Department of Local Government Annual Report 2009–2010](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/3812505a0910e4a04c032c5f482577a000065199/%24file/tp2505.pdf) recorded 128 complaints, two successful general-inspectorate prosecutions and 212 general inspectors appointed across several organisations. Police also held powers under the Act. Those figures document enforcement activity while leaving the broader 2008–2010 request unanswered.
 
 **25 May 2011 — funding and portfolio transfer.** The government announced annual funding of $1.6 million, six additional full-time inspectors and an increase in RSPCA funding to $500,000 annually. It also announced transfer of administration from Local Government to Agriculture and Food and separation of compliance and industry-support functions. Source: [2011–12 State Budget media statement](https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/State-Budget-2011-12%3A-Supporting-our-Community---Increased-resources-to-support-animal-welfare-20110525).
 
-**Question retained:** What staffing, coverage, expenditure and outcomes followed the funding and transfer? An announced appointment or allocation is not sufficient to answer that question.
+**Open question.** After the funding announcement and transfer, how much was spent, who was deployed, which premises did they reach and with what results?
 
 ## 3. 2013–2018: fragmented enforcement and contested powers
 
