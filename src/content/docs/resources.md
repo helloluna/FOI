@@ -26,7 +26,7 @@ Each document is a structural artifact:
 - [DPIRD reform history and current Bill information](https://www.dpird.wa.gov.au/businesses/animal-welfare-businesses/reforming-our-animal-welfare-laws/).
 - [Legislative Council — current inquiries](https://www.parliament.wa.gov.au/parliament/commit.nsf/webInquiriesCouncilCurrent).
 - [Question on Notice 383 — 2020 review recommendation status, 16 September 2025](https://www.parliament.wa.gov.au/parliament/pquest.nsf/viewLCPQuestByDate/CFDAE95E1237734D48258CE400273D4A).
-- [Chief Animal Protection Officer Bill 2025 — second reading speech](https://www.parliament.wa.gov.au/hansard/daily/uh/2025-09-18/7).
+- [Chief Animal Protection Officer Bill 2025 — second reading speech (official Hansard PDF)](/resources/2025_new_bill.pdf).
 
 See [Legislative Timeline](/legislative-timeline) for the historical sources, proposed legislative changes and commencement distinctions. These official links are external sources; no new PDF mirrors are included in this batch.
 
@@ -279,8 +279,8 @@ No full private email threads or personal contact details are reproduced. Furthe
 
 - [Official annual report register](https://www.wa.gov.au/government/publications/annual-reports-office-of-the-information-commissioner).
 - [2025/26 Annual Report Part 1 (PDF)](https://www.wa.gov.au/system/files/2026-09/oic-annual-report-2025-2026-part-1.pdf) — 2025/26 review flows, year-end pending stock and age (pp. 37–39), audited finances (pp. 62, 81, 84), staff profile (p. 87). Source checked directly; external official link, not a new PDF mirror.
-- [2025/26 Annual Report Part 2 (tabled paper 1494)](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211494c660e28a5a9e5b81648258e7500329450/%24file/tp-1494.pdf) — valid review application and disposition tables.
-- [WA 2026/27 Budget Paper 2, Volume 1, pp. 114–115](https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-2026-27-state-budget-vol1/%24file/2026-27-wa-state-budget-vol1.pdf) — separate FOI and privacy service costs and FTE.
+- [2025/26 Annual Report Part 2 (tabled paper 1494)](https://www.wa.gov.au/system/files/2026-10/oic15601annualreport2026pt2webned.pdf) — valid review application and disposition tables.
+- [WA 2026/27 Budget Paper 2, Volume 1, pp. 114–115](https://www.ourstatebudget.wa.gov.au/2026-27/budget-papers/bp2/2026-27-wa-state-budget-bp2-vol1.pdf) — separate FOI and privacy service costs and FTE.
 - [2020/21–2024/25 review and resourcing dataset (CSV)](/resources/OIC_review_and_resourcing_2020-2025.csv).
 - [2024/25–2025/26 valid external review flows (CSV)](/resources/OIC_review_flows_2024-2026.csv).
 - [OIC Review Capacity, Backlog & Resourcing](/oic-starvation) — methods, figures, source discrepancies and remaining limitations.
