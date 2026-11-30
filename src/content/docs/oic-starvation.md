@@ -9,29 +9,31 @@ description: "A source-audited examination of external review volumes, pending c
 
 _Last revised: 30 November 2026._
 
-The earlier page, titled “Systemic Resource Starvation (2002–2025)”, treated a mixture of case counts, timing measures, budget numbers and staffing figures as proof of deliberate underfunding. This revision replaces that table with source-specific, reproducible measures. The long historical record remains relevant, but the most complete directly comparable series rebuilt here is 2020/21–2024/25, with a separate 2025/26 transition update. Earlier annual reports remain available in [Resources](/resources).
+**The review queue more than doubled in 2025/26, even as its average age fell.** Western Australia's Office of the Information Commissioner (OIC) received 316 valid applications for external review and finished 102 valid reviews. At year end, 416 remained open. Their mean age fell from 388 days to 321, and their median age also fell. Even so, the estimated number of reviews waiting over a year rose from about 78 to about 131.
 
-**Principal finding:** The OIC's own reports document a persistent capacity and timeliness problem. In 2020/21–2024/25 the year-end pending caseload nearly doubled and the mean age of unresolved reviews increased by approximately 90%, even as real expenditure increased. In 2025/26, valid receipts rose to 316 and finalisations fell to 102; 416 valid reviews were on hand at year end, while the mean and median age of that stock declined. The stock and the age measures must be read together. These are documented outcomes. They are not, by themselves, proof of the intentions of funding decision-makers.
+From 2020/21 to 2024/25, the year-end queue had already nearly doubled and its mean age had risen by approximately 90%, despite an increase in inflation-adjusted spending. The persistent difficulty is keeping up with demand. The figures alone cannot establish intent.
+
+The earlier analysis, “Systemic Resource Starvation (2002–2025)”, inferred deliberate underfunding from measures that could not be compared directly. The most comparable series runs from 2020/21 to 2024/25. The 2025/26 figures cover the transition to an office with privacy as well as information-access duties. Earlier annual reports are in [Resources](/resources).
 
 ## 1. Measurement and source discipline
 
 | Measure | Meaning |
 |---|---|
-| Reviews received | New external review applications received in the reporting period; valid reviews are separated from invalid applications and other requests where the source permits. |
-| Reviews finalised | Reviews completed during the period, including older matters. |
-| Pending stock | Cases on hand at a specified date; not a count of all requests received over a year. |
-| Mean pending age | Average age of unresolved reviews at that date; **not** average time taken to finish a review. |
-| Finalised after 12 months | Share of cases completed in the reporting period whose age exceeded 12 months. |
-| Clearance ratio | Finalisations divided by new reviews received. It is a flow comparison, not the percentage of that year's applicants whose cases were completed. |
-| Actual cost of services | Audited expenses incurred, not the amount appropriated or the original budget estimate. |
-| Service appropriation | Government funding recognised as service appropriation in the financial statements, separate from total expenses and other income. |
-| FTE | Full-time equivalents under the particular reporting definition; year-end staff profile is not annual-average staffing or dedicated reviewer FTE. |
+| Reviews received | Applications that arrived during the reporting period. Where possible, the figures separate valid reviews from invalid applications and other requests. |
+| Reviews finalised | Reviews the office finished during the period, including cases opened earlier. |
+| Pending stock | Cases still open on a given date. |
+| Mean pending age | Average time those open cases have already waited. How long a completed review took is a separate question. |
+| Finalised after 12 months | Share of completed reviews that were more than 12 months old when they closed. |
+| Clearance ratio | Reviews finished divided by new reviews received. The two groups can include different applicants. |
+| Actual cost of services | Expenses the office incurred, as recorded in the audited accounts. |
+| Service appropriation | Government funding recorded as a service appropriation. The accounts distinguish this from total expenses and other income. |
+| FTE | Full-time equivalents. A year-end staff count measures something different from annual-average staffing or the number of full-time-equivalent reviewers. |
 
-An annual flow deficit (receipts minus finalisations) is not necessarily exactly equal to the change in reported stock because of data corrections, classification changes and other adjustments. Differences between published figures are retained rather than forced to reconcile.
+New reviews minus finished reviews gives the annual flow gap. Corrections, reclassification or other adjustments can make the change in the published queue differ from that gap. The tables retain those differences.
 
 ## 2. Historical context: earlier periods
 
-The [2002/03 annual report](/resources/oic-annual-report-2002-2003.pdf), p. 10 and Table 2, reports 182 complaints received; its foreword separately discusses the speed of closing complaint files. This historical reporting does not by itself supply a comparable 2002/03 mean age of outstanding cases.
+The [2002/03 annual report](/resources/oic-annual-report-2002-2003.pdf) recorded 182 complaints received (p. 10 and Table 2). Its foreword discussed how quickly files closed. The report gives no comparable mean age for cases still open in 2002/03.
 
 The [2019/20 annual report](/resources/oic-annual-report-2019-2020.pdf), p. 24, groups ten years of external review activity into two periods:
 
@@ -40,7 +42,7 @@ The [2019/20 annual report](/resources/oic-annual-report-2019-2020.pdf), p. 24, 
 | 2010/11–2014/15 | 621 | 638 | -17 |
 | 2015/16–2019/20 | 764 | 715 | +49 |
 
-Between these periods, receipts rose 23.0% and finalisations 12.1%. That is a documented divergence between inflow and throughput before 2020. It does not establish why the divergence occurred or that all earlier years were stable. The previous 2002–2025 point estimates, including a purported 95-day baseline, are not reused without source-by-source reconciliation of definitions.
+Receipts rose 23.0% between the two periods. Completions rose 12.1%. The totals show demand outpacing growth in completions before 2020. They establish neither the cause nor a steady trend in each earlier year. Comparing the earlier 2002–2025 estimates, including the claimed 95-day baseline, would first require matching definitions across reports.
 
 ## 3. External review flows and age, 2020/21–2024/25
 

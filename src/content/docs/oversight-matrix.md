@@ -9,65 +9,38 @@ description: An evidence-linked map of statutory responsibilities, citizen-initi
 
 _Last updated: 30 November 2026._
 
+**The applicant obtained records about inspector appointments and training. Who would examine how well the inspections worked?** The Office of the Information Commissioner (OIC) ruled on access to documents. The Ombudsman declined to investigate the underlying complaint. A separate suggestion for a systemic investigation has no recorded outcome.
+
 ## 1. What this matrix measures
 
-The question is not whether Western Australia has oversight institutions. It does. The question is how a citizen's concern moves through those institutions, what each is authorised to examine, what each actually did in this case, and which questions remain unanswered.
+This case follows one citizen's efforts to find out how Western Australia's Department of Primary Industries and Regional Development (DPIRD) assesses its Designated Inspector (DI) function under the *Animal Welfare Act 2002*.
 
-The case concerns the Department of Primary Industries and Regional Development (DPIRD) and its Designated Inspector (DI) function under the *Animal Welfare Act 2002*. It does not purport to assess all animal welfare enforcement, all complaint mechanisms or all public administration in Western Australia.
+For each body, the matrix asks what it can examine, who can bring a matter to it, what it did in this case and what remains open. The symbols from the [Action Log](/action-log) describe individual events.
 
-Four dimensions are kept separate: **mandate**, **access threshold**, **observed response**, and **remaining question**.
+| Symbol | What happened |
+|---|---|
+| `✓` | A record was disclosed or a fact confirmed. |
+| `~` | A procedural step was taken or an outcome is pending. |
+| `∅` | The requested records could not be found or were assessed as nonexistent. |
+| `✖` | Material was withheld or a request declined. |
 
-Evidence symbols follow the [Action Log](/action-log): `✓` disclosed or confirmed; `~` procedural step or pending; `∅` requested records not found or assessed as nonexistent; `✖` withheld or request declined. A symbol describes a specific event, not an entire institution. "Not tested" means no relevant application or outcome has been identified in the archive; it is not evidence of failure.
+"Not tested" means the archive identifies no relevant application or outcome for that route. Its effectiveness in this case remains an open question.
 
 ## 2. The observed pathways
 
-```text
-PUBLIC-INTEREST QUESTION
-How is the DI function monitored and evaluated?
-                    |
-                    v
-DPIRD — FOI applications 1–4
-  ✓ individual records / administrative infrastructure
-  ∅ specified summaries and evaluations
-  ✖ some material withheld
-                    |
-                    v
-OIC — external review of access decisions
-  ✓ ER1 completed, 7 Sep 2026 (D0182026)
-  ~ ER2, ER3, ER4, ER5: later outcomes not recorded
-  Access ruling ≠ evaluation of DI administration
-                    |
-        applicant returns to Ombudsman
-                    v
-OMBUDSMAN — underlying administrative complaint
-  ✖ 20 Nov: investigation declined
-  ✓ 25 Nov: s.18(1)(c), insufficient personal interest
-                    |
-        +-----------+-------------------+
-        |                               |
-        v                               v
-Service complaint               Systemic topic suggestion
-~ automated receipt             ~ submitted 25 Nov
-  about advice given              no selection outcome recorded
-```
+1. **The applicant asked DPIRD for records.** FOI applications 1–4 established that individual inspection records existed and yielded records about how inspectors were appointed and trained. The specified summaries and evaluations could not be found. DPIRD withheld some material.
+2. **The applicant sought external review.** On 7 Sep 2026 the OIC completed the first review (ER1, D0182026). Its ruling concerned access to documents. The archive has no later outcome for ER2, ER3, ER4 or ER5.
+3. **The applicant returned to the Ombudsman about the inspections themselves.** The Ombudsman declined to investigate on 20 Nov and clarified the reason on 25 Nov. Under s.18(1)(c), the applicant had insufficient personal interest.
+4. **The applicant pursued two separate routes on 25 Nov.** A service complaint about the advice given drew an automated receipt. The applicant also suggested a topic for systemic investigation. The archive records no decision to select it.
 
-**Other routes, shown separately because they are not appeals from the OIC:**
+These were steps the applicant took. Each body acted under its own powers. Four other routes sit outside the OIC review process.
 
-```text
-Minister / AWAC        advisory and executive oversight
-  ✓ some records disclosed; ✖ some Cabinet records withheld
-
-Auditor General        performance audit topic selection
-  ~ concern recorded as audit intelligence
-
-Parliament             committee and legislative scrutiny
-  ~ correspondence considered; no inquiry outcome recorded
-
-State Records          recordkeeping compliance oversight
-  Not tested in this case; public reporting channel exists
-```
-
-The arrows above indicate steps actually taken by the applicant, not a hierarchy of appeal rights or formal transfers of jurisdiction between agencies.
+| Route | What the archive records |
+|---|---|
+| Minister and Animal Welfare Advisory Committee (AWAC) | Some advisory and ministerial records were released. Some Cabinet records were withheld. |
+| Auditor General | The office recorded the concern as information it could use when choosing performance audits. |
+| Parliament | The correspondence was considered. The archive records no resulting inquiry outcome. |
+| State Records | A public channel exists for reporting recordkeeping concerns. The archive records no application through it. |
 
 ## 3. Mandate and observed response
 
@@ -94,9 +67,7 @@ The arrows above indicate steps actually taken by the applicant, not a hierarchy
 | Parliamentary correspondence or submission | A means to inform parliamentary and committee work, subject to the applicable procedures. | Automatic commencement of a targeted inquiry. Publication of a submission is also subject to [committee rules](https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/content/committeefaqs). |
 | Recordkeeping non-compliance report | A channel to raise a concrete records-management compliance issue with the Commission. | A general review of all aspects of animal welfare enforcement, or a promised investigation outcome. |
 
-The **observed accountability gap** is the difference between the information-access outcomes documented here and an independent substantive assessment of the administration that gave rise to the original questions.
-
-This is narrower than saying that there is no oversight. The OIC did complete a review; DPIRD did release records; AWAC did report; other institutions have different legitimate powers. These positive facts are part of the evidence, not exceptions to be removed from the narrative.
+DPIRD released records. The OIC reviewed an access decision. AWAC reported to the Minister. The **accountability gap** is the question those actions left open in this case: how well did the department use its inspection powers?
 
 ## 5. The three vacuums revisited
 

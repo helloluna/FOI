@@ -7,34 +7,21 @@ description: Archive of institutional traces, FOI outputs, and policy silences.
 
 > *Some documents speak. Others only point to the silence around them.*
 
-This archive is a **memory scaffold** — a trace of what institutions reveal, conceal, or refuse to record.  
-Each document is a structural artifact:  
-- `✓` Found – documents released
-- `~` In process – delay or procedural step  
-- `∅` Not found / assessed as nonexistent – within the stated scope of a decision  
-- `✖` Withheld or declined – access refused, exemption applied, or a separate request declined
+## Find the original records
+
+- **[Read the first review decision (PDF)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf)** — what the reviewer found about individual records and missing summaries.
+- **[Browse the 115 pages released in FOI4](#foi4-115-page-disclosure)** — appointments, training, search forms and recordkeeping, indexed by original page number.
+- **[Read the Ombudsman correspondence](#ombudsman-correspondence-2026)** — the individual complaint decision, its clarification and two separate follow-up emails.
+- **[Read the external review correspondence](#2026-correspondence--archival-email-transcripts)** — including the ER3 submission and its sources.
+- **[Browse by FOI request](#-foi-traces--institutional-silences)** or use the [Action Log](/action-log) to follow events in date order. The [Oversight Matrix](/oversight-matrix) shows who had the power to act.
+
+**Reading the archive.** ✓ Released · ~ A step in the process · ∅ Requested documents missing or not found · ✖ Withheld or declined.
 
 ---
 
 ## 2026 Source Update
 
-### Legislative reform: official public sources
-
-- [Animal Welfare Amendment Bill 2026 — official progress (Bill No. 95)](https://www.parliament.wa.gov.au/parliament/bills.nsf/BillProgressPopup?ParentUNID=D3DED48ED2747AB448258EB9001713D5&openForm=).
-- [Animal Welfare Amendment Bill 2026 — explanatory memorandum (tabled paper 1864, 25 November 2026)](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211864cb1f620e876a729dd48258ebb0018c6eb/%24file/tp-1864.pdf).
-- [Government media statement, 25 November 2026](https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Major-reforms-to-strengthen-animal-welfare-protections-in-WA-20261125).
-- [DPIRD reform history and current Bill information](https://www.dpird.wa.gov.au/businesses/animal-welfare-businesses/reforming-our-animal-welfare-laws/).
-- [Legislative Council — current inquiries](https://www.parliament.wa.gov.au/parliament/commit.nsf/webInquiriesCouncilCurrent).
-- [Question on Notice 383 — 2020 review recommendation status, 16 September 2025](https://www.parliament.wa.gov.au/parliament/pquest.nsf/viewLCPQuestByDate/CFDAE95E1237734D48258CE400273D4A).
-- [Chief Animal Protection Officer Bill 2025 — second reading speech (official Hansard PDF)](/resources/2025_new_bill.pdf).
-
-See [Legislative Timeline](/legislative-timeline) for the historical sources, proposed legislative changes and commencement distinctions. These official links are external sources; no new PDF mirrors are included in this batch.
-
-For a source-linked map of the institutions, observed responses and remaining questions, see the [Oversight Matrix](/oversight-matrix).
-
 _Last updated: 1 December 2026._
-
-The latest decisions and correspondence are reflected in the [Action Log](/action-log). Links to publicly issued material are provided where available. Documents received directly by the applicant are listed below by title and date while suitable publication copies are prepared. Listing a document here does not indicate that it has been uploaded, or that its entire content may be published.
 
 ### Publicly available institutional sources
 
@@ -83,7 +70,7 @@ This index describes only the documents actually supplied. The FOI decision and 
 
 ### 2026 correspondence — archival email transcripts
 
-The following PDFs reproduce original email text and identify where passages have been selected. Each identifies the date, institutional role, subject, reproduced passage and omissions. Personal identifiers, signatures, contact details and quoted duplicate threads have been removed. Source wording, including apparent errors, is retained within the marked passages; only line wrapping is normalised. Full original messages are retained privately. These transcriptions are not facsimiles or official publications by the agencies.
+These PDFs reproduce original email text. Each gives the date, sender’s role, subject and any omissions. The archive removed personal identifiers, signatures, contact details and repeated email history. Line wrapping has been regularised. Apparent errors in the source are preserved.
 
 | Date | Record | Scope |
 |---|---|---|
@@ -114,6 +101,18 @@ The October–November correspondence documents separate administrative complain
 See also the [Parliamentary Commissioner Act 1971 — current versions](https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a572.html) and the [Ombudsman Investigation Standards announcement](https://ombudsman.wa.gov.au/about-us/news-and-events/lifting-veil-our-new-investigation-standards).
 
 The correspondence reviewed includes routine confidentiality footers. The complete originals remain private; the source extracts are limited to the institutional handling of this public-interest complaint. Publication of other correspondence is considered separately. Parliamentary committee evidence is subject to different publication rules; see the [Legislative Council committee FAQs](https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/content/committeefaqs).
+
+### Legislative reform: official public sources
+
+- [Animal Welfare Amendment Bill 2026 — official progress (Bill No. 95)](https://www.parliament.wa.gov.au/parliament/bills.nsf/BillProgressPopup?ParentUNID=D3DED48ED2747AB448258EB9001713D5&openForm=).
+- [Animal Welfare Amendment Bill 2026 — explanatory memorandum (tabled paper 1864, 25 November 2026)](https://www.parliament.wa.gov.au/publications/tabledpapers.nsf/displaypaper/4211864cb1f620e876a729dd48258ebb0018c6eb/%24file/tp-1864.pdf).
+- [Government media statement, 25 November 2026](https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Major-reforms-to-strengthen-animal-welfare-protections-in-WA-20261125).
+- [DPIRD reform history and current Bill information](https://www.dpird.wa.gov.au/businesses/animal-welfare-businesses/reforming-our-animal-welfare-laws/).
+- [Legislative Council — current inquiries](https://www.parliament.wa.gov.au/parliament/commit.nsf/webInquiriesCouncilCurrent).
+- [Question on Notice 383 — 2020 review recommendation status, 16 September 2025](https://www.parliament.wa.gov.au/parliament/pquest.nsf/viewLCPQuestByDate/CFDAE95E1237734D48258CE400273D4A).
+- [Chief Animal Protection Officer Bill 2025 — second reading speech (official Hansard PDF)](/resources/2025_new_bill.pdf).
+
+See the [Legislative Timeline](/legislative-timeline) for the proposed changes and their status.
 
 ### Primary documents held — publication copies not yet added
 
