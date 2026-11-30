@@ -32,7 +32,7 @@ See [Legislative Timeline](/legislative-timeline) for the historical sources, pr
 
 For a source-linked map of the institutions, observed responses and remaining questions, see the [Oversight Matrix](/oversight-matrix).
 
-_Last updated: 30 November 2026._
+_Last updated: 1 December 2026._
 
 The latest decisions and correspondence are reflected in the [Action Log](/action-log). Links to publicly issued material are provided where available. Documents received directly by the applicant are listed below by title and date while suitable publication copies are prepared. Listing a document here does not indicate that it has been uploaded, or that its entire content may be published.
 
@@ -53,6 +53,8 @@ The latest decisions and correspondence are reflected in the [Action Log](/actio
 | 7 Sep 2026 | [D0182026 — Re MW2 [2026] WAICmr 18](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf) | 5 pages; byte-identical to the OIC decision note supplied to the applicant |
 
 The September decision note is the version designated for publication, not the separate private letter to the applicant. The decision number and citation follow the heading on page 1 and the official decision index; the original note's footer contains a different citation number and is retained unaltered. Redacted DPIRD copies retain the original page order, content and government-issued layout, except for the applicant identifying details. Their private originals are retained separately.
+
+- ✓ [ER5 Information Commissioner’s letter – 10 April 2026 (PDF)](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf) — asks the applicant to identify the additional documents she believes the Minister holds and explain why. This copy preserves the two-page letter as issued, with personal details and the signature obscured. The general procedure guide enclosed with the letter is available through the OIC guidance linked above.
 
 ### FOI4 115-page disclosure
 
@@ -85,7 +87,7 @@ The following files reproduce selected original email body text, not reconstruct
 
 | Date | Record | Scope |
 |---|---|---|
-| 10 Apr 2026 | [10 April — ER5 transmission email](/resources/OIC_F2026202_2026-04-10_Transmission.txt) | Transmission email only; attached OIC letter not reproduced |
+| 10 Apr 2026 | [10 April — ER5 transmission email](/resources/OIC_F2026202_2026-04-10_Transmission.txt) | Cover email referring to the [Information Commissioner’s letter (PDF)](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf) |
 | 26–29 Jun 2026 | [26–29 June — ER4 continuation and acknowledgment](/resources/OIC_F2026197_2026-06-26_29_Continuation.txt) | Applicant's continuation and OIC acknowledgment |
 | 14–15 Jul 2026 | [14–15 July — ER3 allocation and applicant continuation](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt) | Allocation and applicant's opening sections; ongoing merits submissions not reproduced |
 | 15–16 Sep 2026 | [15–16 September — ER2/ER3 continuation](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt) | Invitation to reconsider, confirmation to continue and OIC response |
@@ -114,7 +116,6 @@ The correspondence reviewed includes routine confidentiality footers. The comple
 | Record | Date | Matter |
 |---|---|---|
 | Full OIC preliminary correspondence and applicant's substantive submissions (selected procedural extracts above) | 14–15 Jul 2026 | ER3 |
-| OIC letter attached to 10 April transmission email | 10 Apr 2026 | ER5 |
 
 No full private email threads or personal contact details are reproduced. Further Ombudsman correspondence and parliamentary committee materials remain separate; the published topic suggestion is the applicant's own submission. Complete source records are retained privately.
 
@@ -130,9 +131,9 @@ No full private email threads or personal contact details are reproduced. Furthe
 - ~ [Due Date Extension Request](/resources/FOI2025-008-Request-for-due-date-extension.pdf)  
 - ∅ [Notice of Decision – 30 May 2025](/resources/notice_of_decision.pdf)  
 - ✓ [Facility Inspection Summary (Document 1; courtesy document compiled for applicant)](/resources/foi_document_1_summary.pdf)  
-- ~ [OIC Rejection – 12 June 2025](/resources/oic-rejection.pdf)  
+- ~ [OIC Reply on External Review – 13 June 2025](/resources/oic-rejection.pdf)
 - ✓ [Internal Review Request Email – 13 June 2025](/resources/Internal-Review-Acknowledgement.pdf)
-- ~ [DPIRD Internal Review Acknowledgement – 12 June 2025](/resources/Internal-Review-Acknowledgement-Letter.pdf)  
+- ~ [DPIRD Internal Review Acknowledgement – 16 June 2025](/resources/Internal-Review-Acknowledgement-Letter.pdf)
 - ~ [Internal Review Extension Request – 30 June 2025](/resources/FOI2025-008-IR-extension-of-time-request.pdf)  
 - ✖ [Internal Review Decision – 8 July 2025](/resources/FOI2025-008-IR-Notice-of-Decision.pdf)  
 

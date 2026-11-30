@@ -3,6 +3,7 @@ import starlight from '@astrojs/starlight';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
+  site: 'https://unseenbeings.org',
   integrations: [
     starlight({
       title: 'WA Animal Welfare Transparency',
@@ -39,9 +40,6 @@ export default defineConfig({
       ],
       customCss: ['./src/styles/starlight.css'],
     }),
-    sitemap({
-      // ✅ ensure safe URL access during Netlify builds
-      filter: (page) => typeof page?.url === 'string',
-    }),
+    sitemap({ filter: (page) => new URL(page).pathname.replace(/\/$/, '') !== '/about-september-2025' }),
   ],
 });

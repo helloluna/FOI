@@ -7,7 +7,7 @@ description: Timeline of FOI cycles, institutional nonresponse, and structural m
 
 # Action Log – WA Animal Welfare Transparency  
 **Maintained by Hanyu Liu**  
-_Last updated: 30 November 2026_
+_Last updated: 1 December 2026_
 
 This is a structural record of what was attempted, requested, disclosed, refused, resolved, and left undocumented.
 
@@ -36,9 +36,9 @@ A formal trace of institutional silence.*
 | 21 May 2025 | ~ Extension to 6 June accepted                           | [Due Date Extension](/resources/FOI2025-008-Request-for-due-date-extension.pdf) |
 | 30 May 2025 | ∅ Notice of Decision: section 26 for the outstanding categories           | [Notice of Decision](/resources/notice_of_decision.pdf) |
 | 30 May 2025 | ✓ Inspection statistics compiled for the applicant (later classified as a courtesy document outside formal FOI)                  | [Inspection Summary](/resources/foi_document_1_summary.pdf) |
-| 7 Jun 2025  | ✖ External review prematurely lodged with OIC            | [OIC Rejection Notice](/resources/oic-rejection.pdf) |
+| 11 Jun 2025 | ~ Applicant seeks external review before internal review. OIC replies on 13 June. | [OIC Reply](/resources/oic-rejection.pdf) |
 | 13 Jun 2025 | ~ Internal review formally requested from DPIRD          | [Internal Review Request Email](/resources/Internal-Review-Acknowledgement.pdf) |
-| 18 Jun 2025 | ~ DPIRD confirms internal review process initiated       | [Internal Review Acknowledgement](/resources/Internal-Review-Acknowledgement-Letter.pdf) |
+| 16 Jun 2025 | ~ DPIRD acknowledges the internal review request | [Internal Review Acknowledgement](/resources/Internal-Review-Acknowledgement-Letter.pdf) |
 | 30 Jun 2025 | ~ DPIRD requests 1-week extension for internal review    | [Extension Request](/resources/FOI2025-008-IR-extension-of-time-request.pdf) |
 | 8 Jul 2025  | ∅ Internal review confirms the decision | [IR Decision](/resources/FOI2025-008-IR-Notice-of-Decision.pdf) |
 
@@ -248,7 +248,7 @@ The 28 April 2026 release packet is preserved in seven files. All 115 released p
 | 8 Mar 2026   | ✓ Follow-up sent re review / search concerns                          | [FOI5 IR Request + Rejection](/resources/Foi5_ir_rejection.pdf) |
 | 10 Mar 2026  | ✖ Ministerial FOI Unit confirms no internal review is available because the original decision was made by the principal officer | [FOI5 IR Request + Rejection](/resources/Foi5_ir_rejection.pdf) |
 | Mar 2026     | ✓ External Review lodged with OIC (ER5) | [ER5 Acknowledge Email](/resources/Er5_ack_email.pdf) |
-| 10 Apr 2026 | ~ OIC external review correspondence issued (F2026202) | [OIC transmission email (transcript)](/resources/OIC_F2026202_2026-04-10_Transmission.txt) |
+| 10 Apr 2026 | ~ OIC asks the applicant to identify the additional documents she believes the Minister holds and explain why (F2026202) | [Information Commissioner’s letter](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf), [Cover email](/resources/OIC_F2026202_2026-04-10_Transmission.txt) |
 
 ### 📝 FOI5 Summary
 
