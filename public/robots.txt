@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unseenbeings.org/sitemap.xml
+Sitemap: https://unseenbeings.org/sitemap-index.xml
