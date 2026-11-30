@@ -1,1 +1,14 @@
 /sitemap.xml /sitemap-index.xml 301
+
+# Preserve links to the earlier email transcript URLs.
+/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt /resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.pdf 301
+/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt /resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.pdf 301
+/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.txt /resources/OIC_F2025435_2026-07-15_Supplementary_Submission.pdf 301
+/resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.txt /resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.pdf 301
+/resources/OIC_F2026197_2026-06-26_29_Continuation.txt /resources/OIC_F2026197_2026-06-26_29_Continuation.pdf 301
+/resources/OIC_F2026202_2026-04-10_Transmission.txt /resources/OIC_F2026202_2026-04-10_Transmission.pdf 301
+/resources/Ombudsman_2026-10-27_11-15_Renewed_Assessment.txt /resources/Ombudsman_2026-10-27_11-15_Renewed_Assessment.pdf 301
+/resources/Ombudsman_2026-11-20_25_Clarification.txt /resources/Ombudsman_2026-11-20_25_Clarification.pdf 301
+/resources/Ombudsman_2026-11-20_Investigation_Declined.txt /resources/Ombudsman_2026-11-20_Investigation_Declined.pdf 301
+/resources/Ombudsman_2026-11-25_Service_Complaint.txt /resources/Ombudsman_2026-11-25_Service_Complaint.pdf 301
+/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt /resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.pdf 301

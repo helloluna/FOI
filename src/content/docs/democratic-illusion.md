@@ -62,7 +62,7 @@ The [released search records](/resources/FOI2025-059_Release_02_FOI_Search_Recor
 
 Paragraph 19 of the September 2026 decision distinguishes the applicant's administrative concerns from the role of the section 26 access review. In other words, even a completed external review does not necessarily determine whether the regulatory administration itself is adequate.
 
-The applicant then returned to the Ombudsman. The individual complaint was declined, with insufficient personal interest subsequently identified as the basis. No substantive determination of the adequacy of DI administration is recorded in those replies. Source: [20 November 2026 decision](/resources/Ombudsman_2026-11-20_Investigation_Declined.txt); [25 November 2026 clarification](/resources/Ombudsman_2026-11-20_25_Clarification.txt).
+The applicant then returned to the Ombudsman. The individual complaint was declined, with insufficient personal interest subsequently identified as the basis. No substantive determination of the adequacy of DI administration is recorded in those replies. Source: [20 November 2026 decision (PDF)](/resources/Ombudsman_2026-11-20_Investigation_Declined.pdf); [25 November 2026 clarification (PDF)](/resources/Ombudsman_2026-11-20_25_Clarification.pdf).
 
 This is the third vacuum. It is not the absence of a decision; it is the absence, within the documented pathway, of an independent substantive assessment of the concern that prompted the request.
 
@@ -106,9 +106,9 @@ There is a legitimate reason for institutions to have defined mandates. An infor
 
 In July 2025, the Ombudsman advised the applicant that she could return once the OIC complaints process had concluded, at which time the scope of the Ombudsman's involvement would be assessed. It did not promise to investigate. Source: [22 July 2025 correspondence](/resources/Ombudsman_oic_deadlock.pdf).
 
-The OIC completed the first external review on 7 September 2026, and the applicant made a renewed request on 27 October. On 20 November the Ombudsman declined to investigate. Its 25 November clarification identified section 18(1)(c) of the [Parliamentary Commissioner Act 1971 (WA)](https://www.legislation.wa.gov.au/legislation/Statutes.nsf/law_a572.html) and confirmed it had understood the distinction between the FOI dispute and the underlying administration. Sources: [27 October renewed request and November follow-up](/resources/Ombudsman_2026-10-27_11-15_Renewed_Assessment.txt); [25 November 2026 clarification](/resources/Ombudsman_2026-11-20_25_Clarification.txt).
+The OIC completed the first external review on 7 September 2026, and the applicant made a renewed request on 27 October. On 20 November the Ombudsman declined to investigate. Its 25 November clarification identified section 18(1)(c) of the [Parliamentary Commissioner Act 1971 (WA)](https://www.legislation.wa.gov.au/legislation/Statutes.nsf/law_a572.html) and confirmed it had understood the distinction between the FOI dispute and the underlying administration. Sources: [27 October renewed request and November follow-up (PDF)](/resources/Ombudsman_2026-10-27_11-15_Renewed_Assessment.pdf); [25 November 2026 clarification (PDF)](/resources/Ombudsman_2026-11-20_25_Clarification.pdf).
 
-The applicant's separate service complaint asks whether the personal-interest barrier could reasonably have been identified and communicated earlier. It does not allege that the Ombudsman was responsible for the entire duration of the FOI process, nor does it assert that the office promised a later investigation. Source: [25 November service complaint and automated receipt](/resources/Ombudsman_2026-11-25_Service_Complaint.txt).
+The applicant's separate service complaint asks whether the personal-interest barrier could reasonably have been identified and communicated earlier. It does not allege that the Ombudsman was responsible for the entire duration of the FOI process, nor does it assert that the office promised a later investigation. Source: [25 November service complaint and automated receipt (PDF)](/resources/Ombudsman_2026-11-25_Service_Complaint.pdf).
 
 The complaint poses a structural question about procedural advice. Where eligibility gates are applied at different stages, a citizen may spend considerable time satisfying one process before learning that another condition, independent of the first, stands in the way.
 
@@ -128,9 +128,9 @@ In response to the applicant's clarification request, the Ombudsman stated:
 
 > There is no pathway for an individual complainant to ask for a systemic investigation, rather they are all assessed using the same criteria which is explained in the Topic Selection page of the report.
 
-Source: [25 November 2026 clarification](/resources/Ombudsman_2026-11-20_25_Clarification.txt).
+Source: [25 November 2026 clarification (PDF)](/resources/Ombudsman_2026-11-20_25_Clarification.pdf).
 
-The public invitation to submit information and this response are not necessarily contradictory. They distinguish a channel through which people can offer information from the decision-making power to select an investigation. The applicant submitted a separate suggestion on 25 November. See [25 November systemic topic suggestion](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt). No topic-selection outcome is recorded.
+The public invitation to submit information and this response are not necessarily contradictory. They distinguish a channel through which people can offer information from the decision-making power to select an investigation. The applicant submitted a separate suggestion on 25 November. See [25 November systemic topic suggestion (PDF)](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.pdf). No topic-selection outcome is recorded.
 
 The representational question is this: how can a public-interest concern about beings unable to use civic procedures reach substantive scrutiny when the concerned citizen does not meet the threshold for an individual investigation? The existence of discretionary systemic powers may be part of the answer; whether that pathway produces scrutiny in this case remains open.
 

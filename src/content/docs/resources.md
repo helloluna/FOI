@@ -83,21 +83,21 @@ This index describes only the documents actually supplied. The FOI decision and 
 
 ### 2026 correspondence — archival email transcripts
 
-The following files reproduce selected original email body text, not reconstructed summaries. Each identifies the date, institutional role, subject, reproduced passage and omissions. Personal identifiers, signatures, contact details and quoted duplicate threads have been removed. Source wording, including apparent errors, is retained within the marked passages; only line wrapping is normalised. Full original messages are retained privately. These transcriptions are not facsimiles or official publications by the agencies.
+The following PDFs reproduce original email text and identify where passages have been selected. Each identifies the date, institutional role, subject, reproduced passage and omissions. Personal identifiers, signatures, contact details and quoted duplicate threads have been removed. Source wording, including apparent errors, is retained within the marked passages; only line wrapping is normalised. Full original messages are retained privately. These transcriptions are not facsimiles or official publications by the agencies.
 
 | Date | Record | Scope |
 |---|---|---|
-| 10 Apr 2026 | [10 April — ER5 transmission email](/resources/OIC_F2026202_2026-04-10_Transmission.txt) | Cover email referring to the [Information Commissioner’s letter (PDF)](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf) |
-| 26–29 Jun 2026 | [26–29 June — ER4 continuation and acknowledgment](/resources/OIC_F2026197_2026-06-26_29_Continuation.txt) | Applicant's continuation and OIC acknowledgment |
-| 14–15 Jul 2026 | [14–15 July — ER3 allocation and applicant continuation](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt) | Allocation and opening sections of the applicant’s reply |
-| 15 Jul 2026 | [15 July — ER3 supplementary submission](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.txt) | Applicant’s arguments on search adequacy and requests for further inquiries |
-| 15–16 Sep 2026 | [15–16 September — ER2/ER3 continuation](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt) | Invitation to reconsider, confirmation to continue and OIC response |
-| 25 Nov 2026 | [25 November — applicant's systemic investigation topic suggestion](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt) | Applicant's own substantive topic suggestion; not a response or investigation decision |
+| 10 Apr 2026 | [10 April — ER5 transmission email (PDF)](/resources/OIC_F2026202_2026-04-10_Transmission.pdf) | Cover email referring to the [Information Commissioner’s letter (PDF)](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf) |
+| 26–29 Jun 2026 | [26–29 June — ER4 continuation and acknowledgment (PDF)](/resources/OIC_F2026197_2026-06-26_29_Continuation.pdf) | Applicant's continuation and OIC acknowledgment |
+| 14–15 Jul 2026 | [14–15 July — ER3 allocation and applicant continuation (PDF)](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.pdf) | Allocation and opening sections of the applicant’s reply |
+| 15 Jul 2026 | [15 July — ER3 supplementary submission (PDF)](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.pdf) | Applicant’s arguments on search adequacy and requests for further inquiries |
+| 15–16 Sep 2026 | [15–16 September — ER2/ER3 continuation (PDF)](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.pdf) | Invitation to reconsider, confirmation to continue and OIC response |
+| 25 Nov 2026 | [25 November — applicant's systemic investigation topic suggestion (PDF)](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.pdf) | Applicant's own substantive topic suggestion; not a response or investigation decision |
 
 The July ER3 submission cites two attachments.
 
 - **Attachment A** reproduces the FOI3 search forms released under FOI4. See [Documents 2–7, original packet pp. 6–23](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) and the [FOI4 disclosure index](#foi4-115-page-disclosure).
-- **Attachment B** concerns DPIRD’s description of how it holds inspector records and the offer to speak with the applicant. The [dated original-email extracts](/resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.txt) document the October FOI4 exchange and the separate September FOI3 exchange cited in the submission.
+- **Attachment B** concerns DPIRD’s description of how it holds inspector records and the offer to speak with the applicant. The [dated original-email extracts (PDF)](/resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.pdf) document the October FOI4 exchange and the separate September FOI3 exchange cited in the submission.
 
 ### Ombudsman correspondence 2026
 
@@ -105,11 +105,11 @@ The October–November correspondence documents separate administrative complain
 
 | Date | Source record | What it documents |
 |---|---|---|
-| 27 Oct and 15 Nov 2026 | [27 October and 15 November — renewed assessment and follow-up](/resources/Ombudsman_2026-10-27_11-15_Renewed_Assessment.txt) | Request for assessment of DPIRD administration, not reconsideration of the OIC decision; subsequent follow-up |
-| 20 Nov 2026 | [20 November — decision not to investigate](/resources/Ombudsman_2026-11-20_Investigation_Declined.txt) | Individual complaint declined; direct personal impact and own-motion explanation |
-| 20 and 25 Nov 2026 | [20–25 November — clarification of grounds and systemic pathway](/resources/Ombudsman_2026-11-20_25_Clarification.txt) | Applicant's questions and the Ombudsman's clarification of s.18(1)(c), complaint scope and systemic topic selection |
-| 25 Nov 2026 | [25 November — separate service complaint and automated receipt](/resources/Ombudsman_2026-11-25_Service_Complaint.txt) | Applicant's separate service complaint and automated receipt, not a substantive decision |
-| 25 Nov 2026 | [Systemic investigation topic suggestion](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt) | Applicant's own suggestion made in response to the public invitation |
+| 27 Oct and 15 Nov 2026 | [27 October and 15 November — renewed assessment and follow-up (PDF)](/resources/Ombudsman_2026-10-27_11-15_Renewed_Assessment.pdf) | Request for assessment of DPIRD administration, not reconsideration of the OIC decision; subsequent follow-up |
+| 20 Nov 2026 | [20 November — decision not to investigate (PDF)](/resources/Ombudsman_2026-11-20_Investigation_Declined.pdf) | Individual complaint declined; direct personal impact and own-motion explanation |
+| 20 and 25 Nov 2026 | [20–25 November — clarification of grounds and systemic pathway (PDF)](/resources/Ombudsman_2026-11-20_25_Clarification.pdf) | Applicant's questions and the Ombudsman's clarification of s.18(1)(c), complaint scope and systemic topic selection |
+| 25 Nov 2026 | [25 November — separate service complaint and automated receipt (PDF)](/resources/Ombudsman_2026-11-25_Service_Complaint.pdf) | Applicant's separate service complaint and automated receipt, not a substantive decision |
+| 25 Nov 2026 | [Systemic investigation topic suggestion (PDF)](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.pdf) | Applicant's own suggestion made in response to the public invitation |
 
 See also the [Parliamentary Commissioner Act 1971 — current versions](https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a572.html) and the [Ombudsman Investigation Standards announcement](https://ombudsman.wa.gov.au/about-us/news-and-events/lifting-veil-our-new-investigation-standards).
 
