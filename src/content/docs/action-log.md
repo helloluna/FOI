@@ -92,7 +92,7 @@ Aggregate DI inspection counts, summaries of inspection outcomes, and internal e
 | 9 Oct 2025   | Ombudsman   | Further correspondence concerning jurisdiction and the pending FOI review | [Ombudsman No Reply](/resources/Ombudsman_noreply.pdf) |
 | 16 Oct 2025  | Estimates & Financial Operations Committee | Acknowledged the submission; no follow-up recorded at that stage | [Financial Committee Reply](/resources/Financial_committee_reply.pdf) |
 | 22 Oct 2025  | Public Administration Committee | Acknowledged receipt; further correspondence is not published |
-| 6 May 2026 | Estimates & Financial Operations Committee | Considered the FOI4 and FOI5 correspondence and resolved to note it and take no further action | Committee correspondence, 6 May 2026 (publication copy pending) |
+| 6 May 2026 | Estimates & Financial Operations Committee | Considered the FOI4 and FOI5 correspondence and resolved to note it and take no further action | [Committee reply record](/resources/#committee-reply-2026-05-06) |
 
 **Subsequent Ombudsman pathway (2026):**
 
@@ -165,6 +165,8 @@ Documents relating to AWAC consideration of DI oversight, internal assessment of
 | 7 Nov 2025  | ∅ IR3 decision maintains section 26 position | [IR3 Decision](/resources/Ir3.pdf) |
 | 9 Nov 2025  | ✓ External Review lodged with OIC (ER3)                 | [ER3 Application](/resources/Er3_ack_email.pdf) |
 | 1 Dec 2025 | ~ OIC acknowledgement received for ER3                  | [ER3 OIC Email](/resources/Er3_oic_email.pdf), [ER3 Acknowledge Letter](/resources/Er3_ack_letter.pdf) |
+| 14 Jul 2026 | ~ OIC assigns ER3 to a review officer | [Allocation extract](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt) |
+| 15 Jul 2026 | ~ Applicant files a supplementary submission citing the search records released under FOI4 | [Supplementary submission](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.txt) |
 
 ### 📝 FOI3 Summary
 
@@ -174,7 +176,7 @@ Specified ministerial and parliamentary briefing documents, communications with 
 **What was revealed:**
 - DPIRD's initial and internal review decisions maintained that documents within the specified scope were not identified.
 - The 13 October 2025 decision (paragraphs 23–27) states that DIs are a subclass of General Inspectors, that outcome data is not recorded according to whether GI or DI powers were required, and that DPIRD does not have a separate DI-specific regulatory framework, risk assessments or internal compliance reports.
-- On 14 July 2026 the OIC advised that ER3 had been allocated to a review officer. On 15 July the applicant submitted further arguments about the searches and scope assessment, drawing on [search records disclosed through FOI4](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) (Documents 2–7, original packet pp. 6–23). These arguments remain submissions, not findings by the OIC. See [the 14–15 July procedural extracts](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt).
+- On 14 July 2026 the OIC advised that ER3 had been allocated to a review officer. On 15 July the applicant submitted further arguments about the searches and scope assessment, drawing on [search records disclosed through FOI4](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) (Documents 2–7, original packet pp. 6–23). These arguments remain submissions, not findings by the OIC. See the [15 July submission](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.txt) and the [DPIRD correspondence excerpts](/resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.txt).
 - Document 2 records 53 results in an Objective workspace and 31 in OneDrive; Document 5 records 57 results. The forms classify the located records as outside scope. These figures are search hits, not necessarily distinct documents or proof of responsive records. Document 7 states that its author restricted the search to the third category of the request. See [Document 2](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1), [Document 5](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=9) and [Document 7](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=15). The adequacy of the overall searches remains a matter for ER3.
 - On 15–16 September 2026 the applicant confirmed continuation of ER3 alongside ER2, and OIC indicated no further submission was required at that time. See [the email exchange](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt).
 

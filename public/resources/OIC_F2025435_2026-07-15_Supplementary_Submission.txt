@@ -1,0 +1,193 @@
+UNSEEN BEINGS — ARCHIVAL EMAIL TRANSCRIPT
+Source: original email retained privately. Line wrapping is normalised. Salutations, signatures, contact details and quoted thread history are omitted.
+
+DATE: 15 July 2026 (AWST)
+FROM: Applicant
+TO: OIC Senior Review Officer
+SUBJECT: RE: FOI ACT - EXTERNAL REVIEW - DEPARTMENT OF PRIMARY INDUSTRIES AND REGIONAL DEVELOPMENT (Our ref: F2025435 | Agency ref: FOI2025-049)
+
+[BEGIN SOURCE TEXT]
+Thank you for your email of 14 July 2026.
+
+1. Confirmation
+
+I confirm that I wish to continue pursuing the external review in matter F2025435.
+
+2. Issue under review
+
+My application sought three categories of documents concerning the Designated Inspector (DI) function.
+
+I am not asking that the application be expanded to documents concerning General Inspectors generally.
+
+The issue is whether the searches undertaken were reasonably capable of locating documents falling within the three requested categories, given the way DPIRD says DI-related records are held and described.
+
+Locating possible documents and then assessing whether their contents fall within scope are separate steps. My concern relates both to the searches undertaken and to the treatment of records returned by those searches.
+
+3. Offer of engagement
+
+Your email refers to an opportunity to seek assistance from DPIRD's Operations and Compliance Director to clarify the scope or terminology of my application.
+
+As recorded at paragraphs 10 and 11 of the notice of decision, on 19 September 2025 DPIRD offered to provide information about the legislation and operations of General Inspectors, including the statutory transition from General Inspector to Designated Inspector.
+
+The offer was not framed as a process for agreeing on search terms or resolving the scope of the FOI application. By that time, searches had already been commissioned on 28 August 2025 and were being conducted on DPIRD's interpretation of the application.
+
+I declined the offer in writing on 20 September 2025 because I wished to maintain a clear and reviewable written record. I have nevertheless engaged with DPIRD in writing throughout the FOI process. When the same offer was repeated in FOI2025-059 on 31 October 2025, I responded in writing on the same day (Attachment B).
+
+Whether or not an applicant accepts an informal briefing, the adequacy of a section 26 decision must ultimately be assessed by reference to the searches actually undertaken.
+
+4. New and relevant information
+
+On 28 April 2026, I first obtained, through FOI2025-059, the search records completed by DPIRD officers when processing FOI2025-049 (Documents 2–7 of that release; Attachment A). These records were not available to me when the original decision, internal review decision and external review application were made.
+
+My previous submissions concerning the searches were necessarily based on the limited descriptions contained in the decisions. The newly released forms provide direct evidence of the searches actually undertaken.
+
+4.1 Substantial numbers of records were returned by the searches and assessed as outside scope
+
+Document 2 records that the Principal Policy Officer, Animal Welfare Policy:
+
+searched the "AW Act Review Project (secured)" workspace using "designated inspector" and located 53 records; and
+
+searched OneDrive using the same term and located 31 records.
+
+The form records that no documents were deemed within scope.
+
+The officer also stated:
+
+"I have not been involved with the designated inspector 'program'. My documents reflect my involvement in the Animal Welfare Act Review and implementation and development of the Animal Welfare (Amendment) Bill."
+
+Document 5 records an Objective search using:
+
+"Designated inspector";
+
+"Designated inspectors"; and
+
+"Designated inspector's".
+
+That search returned 57 records, none of which were deemed within scope.
+
+The officer also stated:
+
+"Documents have been provided that are not considered to be within scope but nevertheless have been provided for your consideration."
+
+Document 6 records that documents were located through searches of laptop and Outlook files, including archived mail, but none were considered within scope.
+
+Document 4, completed by Executive and Ministerial Services, records that one document was located. The form contains the handwritten word "Hansard", but records no search terms and does not explain how the located document was treated.
+
+The internal review decision similarly states at paragraph 28:
+
+"Whilst documents relating to the topic of DI's exist within DPIRD and were identified as a result of the searches described above, no documents were identified that met the scope of your Application."
+
+The section 26 finding therefore depends substantially on DPIRD's assessment that the records returned by those searches fell outside scope, rather than simply on searches returning no records.
+
+The released search forms do not record a document-by-document explanation of those exclusion decisions.
+
+I ask that the OIC obtain and examine:
+
+the documents actually supplied to the FOI team for consideration;
+
+any list, schedule or other record identifying those documents; and
+
+any record of the basis upon which they were excluded from scope.
+
+4.2 The recorded search terms did not target the distinguishing features of Categories 1 and 2
+
+None of the released forms records a search using "Ombudsman", "Auditor General" or "OAG", although those bodies are expressly identified in Category 2 of the application.
+
+For Category 1, the search form completed by Executive and Ministerial Services — the business unit most likely to hold ministerial and parliamentary material — records no search terms, despite the form requesting that the terms used be listed.
+
+Document 3 records that current Animal Welfare Policy officers searched their mail and laptop files using:
+
+"designated";
+
+"trespass"; and
+
+"trespass Bill".
+
+Those terms do not appear directed to each of the three requested categories, particularly:
+
+communications with the Ombudsman or Office of the Auditor General;
+
+ministerial or parliamentary briefings concerning inspection outcomes, data integrity or compliance issues; and
+
+internal risk, audit or compliance assessments.
+
+The relevant functional terminology was already set out in the application, including Minister, Parliament, Estimates, Ombudsman, Auditor General, risk assessment, risk register, internal audit, recordkeeping and data integrity.
+
+The issue was therefore not a lack of terminology supplied by the applicant. The released forms indicate that these terms were not used in the recorded searches.
+
+4.3 Not every officer searched all three categories, and access to relevant areas was uncertain
+
+Document 7 records that the Senior Livestock Compliance Inspector searched Objective using "designated inspection risk".
+
+The officer stated:
+
+"I restricted my search to point 3 of the FOI as I'm not confident that a nil return on the other 2 points would be an accurate result or because I did not have access to those areas."
+
+This is directly relevant to whether all three categories were searched by officers with access to the appropriate systems and business areas.
+
+Each of the officers completing Documents 2, 5 and 6 recorded either that they had not been involved in the DI program or that they had not been involved in the matter during the relevant date range.
+
+Document 3 identifies that relevant matters may have been handled by an officer who had previously worked in Animal Welfare Policy, and by an ex-employee. The released material does not establish whether the mailboxes, including archived mail, Objective records or other holdings associated with those individuals were independently searched.
+
+4.4 DPIRD's description of its own record structure
+
+In correspondence dated 31 October 2025 concerning FOI2025-059 (Attachment B), DPIRD stated:
+
+"DPIRD does not hold documentation specifically relating to DIs which is separate to that for General Inspectors …"
+
+DPIRD explained that Designated Inspectors are a subclass of General Inspectors appointed under section 35A of the Animal Welfare Act 2002.
+
+I rely on this information only to explain the agency's record structure. I am not seeking to expand FOI2025-049 to unrelated General Inspector records.
+
+Where DI-related records are not held separately, searches confined to the exact expression "Designated Inspector" may not identify every document concerning the DI function.
+
+Using broader functional or organisational terms to locate possible records does not alter the scope of the application. Any document located would still need to be assessed by reference to whether its contents concern one of the three requested categories.
+
+5. Requests
+
+In light of this new information, I ask that:
+
+the external review continue;
+
+the OIC obtain and examine the documents actually supplied to the FOI team for scope consideration, together with any list or record explaining their exclusion;
+
+the OIC establish which officers or business areas searched each of the three requested categories and whether they had access to the relevant systems;
+
+the OIC establish whether the holdings of the individuals identified in Document 3, including archived mailboxes and Objective records, were searched; and
+
+DPIRD be asked to undertake targeted further searches, as section 26(2) of the FOI Act contemplates on review, using the functional terms already contained in the application, including:
+
+ministerial, briefing, Estimates and parliamentary terms for Category 1;
+
+Ombudsman, Auditor General and OAG for Category 2; and
+
+risk, risk register, audit, compliance and recordkeeping terms for Category 3,
+
+cross-referenced where appropriate with animal welfare, inspector, General Inspector, Designated Inspector and section 35A terminology.
+
+6. Conclusion
+
+I do not ask the Commissioner to presume that the requested documents exist.
+
+My submission is that:
+
+(a) the records returned by DPIRD's own searches provide reasonable grounds to consider that documents falling within the requested categories may exist and be held by the agency; and
+
+(b) the newly released search records raise a substantive question about whether the searches and scope assessments undertaken were capable of resolving that question.
+
+In particular:
+
+substantial numbers of records were returned and assessed as outside scope;
+
+the recorded terms did not target important features of Categories 1 and 2;
+
+at least one officer expressly did not search two of the three categories because the officer could not confidently provide an accurate nil result or may not have had access to the relevant areas; and
+
+DPIRD has since confirmed that DI-related records are not necessarily held separately from broader General Inspector records.
+
+For those reasons, I submit that the agency's section 26 decision should not be affirmed without further inquiry and targeted searches.
+
+Please acknowledge receipt of this submission and confirm that the review remains open.
+[END SOURCE TEXT]
+
+Archive note: This records the applicant’s submissions and requests in ER3. The search records cited as Attachment A appear in the FOI4 disclosure, Documents 2–7 (original packet pages 6–23). A separate source transcript gives the dated correspondence relevant to Attachment B and to the September offer discussed in section 3.

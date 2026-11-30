@@ -89,11 +89,15 @@ The following files reproduce selected original email body text, not reconstruct
 |---|---|---|
 | 10 Apr 2026 | [10 April — ER5 transmission email](/resources/OIC_F2026202_2026-04-10_Transmission.txt) | Cover email referring to the [Information Commissioner’s letter (PDF)](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf) |
 | 26–29 Jun 2026 | [26–29 June — ER4 continuation and acknowledgment](/resources/OIC_F2026197_2026-06-26_29_Continuation.txt) | Applicant's continuation and OIC acknowledgment |
-| 14–15 Jul 2026 | [14–15 July — ER3 allocation and applicant continuation](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt) | Allocation and applicant's opening sections; ongoing merits submissions not reproduced |
+| 14–15 Jul 2026 | [14–15 July — ER3 allocation and applicant continuation](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.txt) | Allocation and opening sections of the applicant’s reply |
+| 15 Jul 2026 | [15 July — ER3 supplementary submission](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.txt) | Applicant’s arguments on search adequacy and requests for further inquiries |
 | 15–16 Sep 2026 | [15–16 September — ER2/ER3 continuation](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.txt) | Invitation to reconsider, confirmation to continue and OIC response |
 | 25 Nov 2026 | [25 November — applicant's systemic investigation topic suggestion](/resources/Ombudsman_2026-11-25_Systemic_Topic_Suggestion.txt) | Applicant's own substantive topic suggestion; not a response or investigation decision |
 
-For the July ER3 submission, the released agency evidence is separately available in the [FOI4 disclosure index](#foi4-115-page-disclosure). The September OIC final decision note is available as its original PDF above.
+The July ER3 submission cites two attachments.
+
+- **Attachment A** reproduces the FOI3 search forms released under FOI4. See [Documents 2–7, original packet pp. 6–23](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) and the [FOI4 disclosure index](#foi4-115-page-disclosure).
+- **Attachment B** concerns DPIRD’s description of how it holds inspector records and the offer to speak with the applicant. The [dated original-email extracts](/resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.txt) document the October FOI4 exchange and the separate September FOI3 exchange cited in the submission.
 
 ### Ombudsman correspondence 2026
 
@@ -115,7 +119,7 @@ The correspondence reviewed includes routine confidentiality footers. The comple
 
 | Record | Date | Matter |
 |---|---|---|
-| Full OIC preliminary correspondence and applicant's substantive submissions (selected procedural extracts above) | 14–15 Jul 2026 | ER3 |
+| OIC preliminary assessment (allocation extract above) | 14 Jul 2026 | ER3 |
 
 No full private email threads or personal contact details are reproduced. Further Ombudsman correspondence and parliamentary committee materials remain separate; the published topic suggestion is the applicant's own submission. Complete source records are retained privately.
 
@@ -210,6 +214,7 @@ No full private email threads or personal contact details are reproduced. Furthe
 ---
 
 ## 📨 Political & Committee Responses
+- ~ <span id="committee-reply-2026-05-06">Estimates & Financial Operations Committee reply – 6 May 2026</span> — the secretariat advised that the committee noted the FOI4 and FOI5 correspondence and decided to take no further action. Source: reply received by the applicant on 6 May. See the [Action Log](/action-log/#-oversight-escalation-cycle-1).
 - ✓ [Broadcast Email FOI1 – Parliament, NGOs, Media](/resources/Foi1_broadcast_email.pdf)
 - ✓ [Broadcast Email FOI2 – Parliament, NGOs, Media](/resources/Foi2_broadcast_email.pdf)
 - ✓ [Broadcast Email FOI3 – Parliament, NGOs, Media](/resources/Foi3_broadcast_email.pdf)
