@@ -9,13 +9,26 @@ description: Archive of institutional traces, FOI outputs, and policy silences.
 
 ## Find the original records
 
-- **[Read the first review decision (PDF)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf)** — what the reviewer found about individual records and missing summaries.
+- **[Read the first review decision (PDF, starting on page 2)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf#page=2)** — what the reviewer found about individual records and missing summaries.
 - **[Browse the 115 pages released in FOI4](#foi4-115-page-disclosure)** — appointments, training, search forms and recordkeeping, indexed by original page number.
 - **[Read the Ombudsman correspondence](#ombudsman-correspondence-2026)** — the individual complaint decision, its clarification and two separate follow-up emails.
 - **[Read the external review correspondence](#2026-correspondence--archival-email-transcripts)** — including the ER3 submission and its sources.
 - **[Browse by FOI request](#-foi-traces--institutional-silences)** or use the [Action Log](/action-log) to follow events in date order. The [Oversight Matrix](/oversight-matrix) shows who had the power to act.
 
 **Reading the archive.** ✓ Released · ~ A step in the process · ∅ Requested documents missing or not found · ✖ Withheld or declined.
+
+---
+
+## Where to start in each document
+
+Page numbers count from the first page of the PDF. If a link opens the cover page, use the page number below to find the passage.
+
+- **What did the first reviewer find?** [FOI1 decision, pp. 2–3](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf#page=2). Read paragraphs 13–21 for the difference between records of individual inspections and the summaries Citizen A asked for.
+- **How did the department search for the FOI3 records?** [FOI3 search forms, pp. 1–18](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1). Start with Document 2 on p. 1 and [Document 7 on p. 15](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=15) for what officers recorded about where they looked and what they included.
+- **What did the department release under FOI4?** [April decision, pp. 16–17](/resources/FOI2025-059_2026-04-28_Notice_of_Decision.pdf#page=16). The document schedule lists what the department released, edited or withheld. The [disclosure index](#foi4-115-page-disclosure) links to the released material.
+- **What changed after further FOI4 searches?** [June addendum, p. 8](/resources/FOI2025-059_2026-06-26_Addendum_Notice_of_Decision.pdf#page=8). Start at paragraphs 42–48 for the revised access decision. See [p. 11, paragraph 69](/resources/FOI2025-059_2026-06-26_Addendum_Notice_of_Decision.pdf#page=11) for the reason Document 20 was withheld.
+- **What did the Commissioner ask about FOI5?** [April letter, p. 2](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf#page=2). Look for the paragraph beginning “Therefore, if you wish to pursue” for what the applicant was asked to provide.
+- **Why did the Ombudsman decline the individual complaint?** [20 November decision, p. 1](/resources/Ombudsman_2026-11-20_Investigation_Declined.pdf#page=1) and [25 November reply, p. 2](/resources/Ombudsman_2026-11-20_25_Clarification.pdf#page=2). Look for the reply about “insufficient personal interest” for the office’s explanation.
 
 ---
 

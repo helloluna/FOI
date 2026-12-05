@@ -11,7 +11,13 @@ description: What happened when one person asked Western Australia how it checks
 
 **When an inspector visits a farm, who checks what happens next?**
 
-One person set out to find out. This archive follows her five freedom of information (FOI) requests and the replies from Western Australian public bodies. Start with [her story](#️-the-story-of-citizen-a), look up [a request in the Action Log](/action-log), or [open the original records](/resources).
+One person set out to find out. This archive follows her five freedom of information (FOI) requests and the replies from Western Australian public bodies.
+
+## Start here
+
+1. [Read Citizen A’s story](#️-the-story-of-citizen-a). Follow one person who asked what happened after animal welfare inspections.
+2. [See what her first request found](/action-log/#-foi1-summary). The first request is called FOI1. Its summary explains which records existed and which were likely never made.
+3. [Check the official decision](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf#page=2) (PDF). Read numbered paragraphs 13–21 on pages 2–3.
 
 ## 🕊️ The Story of Citizen A
 
@@ -26,6 +32,8 @@ Citizen A wanted to know how farmed animals were being protected. She asked how 
 **So she went back to the Ombudsman.** This time she asked about how DPIRD ran the inspector function. The Ombudsman declined to investigate her individual complaint and later explained that it found insufficient personal interest. Citizen A sent two more emails. One asked the office to look at its earlier advice. The other suggested a wider investigation into inspector oversight. [Read the November correspondence](/resources/#ombudsman-correspondence-2026).
 
 She kept the records, including the ones that changed her mind.
+
+**Next** · [Read the FOI1 result in plain English](/action-log/#-foi1-summary).
 
 ## Findings So Far — November 2026
 

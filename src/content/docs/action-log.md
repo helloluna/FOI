@@ -5,17 +5,17 @@ description: Timeline of FOI cycles, institutional nonresponse, and structural m
 
 # Action Log – WA Animal Welfare Transparency
 **Maintained by Hanyu Liu**  
-_Last updated: 1 December 2026_
+_Last updated: 6 December 2026_
 
 Five requests followed the same question through different offices. What does Western Australia record about its animal welfare inspections, and who can act on what those records show?
 
 ## Find a request
 
-- **[FOI1 · Inspection results](#-cycle-1--foi-on-designated-inspectors-dpird)** — the first external review ended in September 2026.
-- **[FOI2 · Rules and risk](#-cycle-2--foi2-oversight--institutional-risk-blind-spots)** — what guidance and oversight records DPIRD held.
-- **[FOI3 · Briefings and accountability](#-cycle-3--foi3-ministerial-briefings--integrity-channels)** — what records went up the chain and how DPIRD searched.
-- **[FOI4 · Appointment, training and records](#-cycle-4--foi4-administrative-infrastructure--assurance-gaps)** — where the 115 released pages came from.
-- **[FOI5 · Ministerial oversight](#-cycle-5--foi5-ministers-office-oversight-awac--di-governance)** — advice, annual reports and withheld briefings.
+- **[FOI1 · Inspection results](#-foi1-summary)** — the first external review ended in September 2026.
+- **[FOI2 · Rules and risk](#-foi2-summary)** — what guidance and oversight records DPIRD held.
+- **[FOI3 · Briefings and accountability](#-foi3-summary)** — what records went up the chain and how DPIRD searched.
+- **[FOI4 · Appointment, training and records](#-foi4-summary)** — where the 115 released pages came from.
+- **[FOI5 · Ministerial oversight](#-foi5-summary)** — advice, annual reports and withheld briefings.
 
 [Ombudsman correspondence](#-oversight-escalation-cycle-1) · [All documents](/resources) · [How FOI works](#foi-process-flow) · [Glossary](#-glossary-of-key-terms)
 
@@ -27,11 +27,11 @@ Five requests followed the same question through different offices. What does We
 
 | Matter | Latest confirmed position in records examined |
 |---|---|
-| ER1 — F2025236 | Completed 7 September 2026; decision D0182026, section 26 refusal |
-| ER2 — F2025358 | Continuation confirmed 15–16 September 2026 |
-| ER3 — F2025435 | Continuation confirmed 15–16 September 2026 |
-| ER4 — F2026197 | April decision and June addendum; continuation confirmed 26–29 June 2026 |
-| ER5 — F2026202 | OIC correspondence 10 April 2026 |
+| [FOI1](#-foi1-summary) · ER1 (F2025236) | Review completed 7 September 2026. The requested summaries were likely never made (D0182026). |
+| [FOI2](#-foi2-summary) · ER2 (F2025358) | Applicant confirmed the review should continue on 15–16 September 2026 |
+| [FOI3](#-foi3-summary) · ER3 (F2025435) | Applicant confirmed the review should continue on 15–16 September 2026 |
+| [FOI4](#-foi4-summary) · ER4 (F2026197) | April decision and June addendum; continuation confirmed 26–29 June 2026 |
+| [FOI5](#-foi5-summary) · ER5 (F2026202) | OIC correspondence 10 April 2026 |
 | Ombudsman individual DPIRD complaint | Declined 20 November; basis clarified 25 November 2026 |
 | Ombudsman service complaint | Submitted 25 November; automated receipt, outcome not yet recorded |
 | Ombudsman systemic topic suggestion | Submitted 25 November; topic-selection outcome not yet recorded |
@@ -42,6 +42,20 @@ Dates show the last event documented in the records reviewed.
 
 ## 🔁 Cycle 1 – FOI on Designated Inspectors (DPIRD)
 *How many inspections took place, what did they find and who followed up?*
+
+### 📝 FOI1 Summary
+
+**The short answer.** The department had records of individual inspections. The reviewer found that the requested totals and summaries of what inspectors found were likely never made.
+
+**What Citizen A asked for.** She asked for totals and a summary of what designated inspectors found between 1 January 2022 and 5 April 2025. She also asked for any reviews or audits of inspector numbers, capacity, training and resources.
+
+The department made a new set of figures for Citizen A from the data it held. The Office of the Information Commissioner (OIC) treated those figures as something the department provided outside the formal decision. The department told the reviewer it had never carried out the specific evaluations, reports or audits she asked for.
+
+**Question still open.** Who pulls together the results of individual inspections and checks what they show? The archive’s earlier account of the internal review has been corrected to reflect the distinction between individual records and summaries.
+
+**Where it stands.** The independent review ended on 7 September 2026. The reviewer changed the decision to a refusal under section 26 for all the records requested (ER1, F2025236). Section 26 applies when the requested records cannot be found after reasonable searches or do not exist.
+
+**Next** · [Read decision D0182026 (PDF), pages 2–3, paragraphs 13–21](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf#page=2). See also [the official decisions index](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner) or [the guide to other original records](/resources/#where-to-start-in-each-document).
 
 ### 📅 FOI1 – Timeline of Requests and Responses
 
@@ -58,21 +72,6 @@ Dates show the last event documented in the records reviewed.
 | 16 Jun 2025 | ~ DPIRD acknowledges the internal review request | [Internal Review Acknowledgement](/resources/Internal-Review-Acknowledgement-Letter.pdf) |
 | 30 Jun 2025 | ~ DPIRD requests 1-week extension for internal review    | [Extension Request](/resources/FOI2025-008-IR-extension-of-time-request.pdf) |
 | 8 Jul 2025  | ∅ Internal review confirms the decision | [IR Decision](/resources/FOI2025-008-IR-Notice-of-Decision.pdf) |
-
-### 📝 FOI1 Summary
-
-**What was asked:**  
-From 1 January 2022 to 5 April 2025, how many inspections did designated inspectors (DIs) carry out and what did they find? The request also sought evaluations, reports or audits of inspector numbers, capacity, training and resources.
-
-**What the evidence establishes (updated after external review):**
-- Individual inspections took place and related records were identified.
-- The requested consolidated statistics and outcome summaries were not located and were considered likely never to have been created.
-- DPIRD told the OIC that the particular evaluations, reports and audits sought had not been undertaken.
-- A new statistics document was compiled from raw data for the applicant. The OIC treated it as a courtesy release, outside the formal FOI decision.
-
-**Question still open.** Who pulls together the results of individual inspections and checks what they show? OIC found individual records. Its finding of likely absence concerned the summaries and evaluations named in the request. That distinction corrects the archive’s earlier reading of the internal review.
-
-**Status:** ER1 completed — F2025236, decision D0182026, 7 September 2026. The decision was varied to refusal under section 26 for the entire application. See [D0182026 — decision note (PDF)](/resources/OIC_D0182026_2026-09-07_Decision_Note.pdf) and [OIC published decisions (2026), D0182026](https://www.wa.gov.au/organisation/office-of-the-information-commissioner/commissioners-foi-act-decisions-2026-2030-office-of-the-information-commissioner), especially paragraphs 6–9, 13–21 and 22–25.
 
 ---
 
@@ -133,6 +132,26 @@ The linked transcripts preserve the relevant decision, clarification and applica
 ## 🔁 Cycle 2 – FOI2: Oversight & Institutional Risk Blind Spots
 *A structured escalation — from absence of data, to absence of oversight.*
 
+### 📝 FOI2 Summary
+
+**The short answer.** The department refused access to the specific guidance and risk records requested. Later requests turned up training material and advisory committee reports. Citizen A has asked the independent reviewer to look at the searches.
+
+**What was asked:**
+
+Documents relating to AWAC consideration of DI oversight, internal assessment of DI-related data or risk issues, and current DI procedures or operational guidance.
+
+**What was revealed:**
+
+- The initial and internal review decisions refused access under section 26 for the documents within the specified scope.
+- The applicant disputes the adequacy and scope of the searches. These objections are not findings that the searches were unreasonable.
+- FOI4 subsequently disclosed [Appointment and designation templates](/resources/FOI2025-059_Release_01_Appointment_Templates.pdf) and training material under the broader DI/GI framework ([Animal Welfare 2020 training material](/resources/FOI2025-059_Release_04_Animal_Welfare_Training.pdf), [The Regulatory Role training material](/resources/FOI2025-059_Release_06_Regulatory_Role_Training.pdf)); FOI5 disclosed a general-inspector training report and AWAC annual reports for 2022 and 2023. Those disclosures must be considered alongside the earlier scope-specific refusals.
+- The FOI4 release includes [search forms concerning the second application](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=19) (Documents 8–10, original packet pp. 24–32). One form records that documents were excluded because they did not refer specifically to DIs; another refers to AWAC's inspector training report while recording that the relevant consideration was not distinct from general inspectors. These are the agency officers' recorded search comments, not an independent finding that the searches were sufficient.
+- On 15 September 2026 OIC invited the applicant to reconsider continuing ER2 and ER3 following the FOI1 decision. The applicant confirmed that both should continue. On 16 September OIC advised that no further submissions were required at that time. See [the 15–16 September email exchange (PDF)](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.pdf).
+
+**Structural question — Process vacuum:** Are the management procedures, risk controls and advisory arrangements relevant to DI activity adequate, including where they sit within the broader General Inspector framework? The FOI2 refusals alone do not establish that no such controls exist in any form.
+
+**Status:** ER2 (F2025358) — continuation confirmed 15–16 September 2026; no later determination identified in the records examined.
+
 ### 📅 FOI2 – Timeline
 
 | Date        | Event                                                    | Linked Document |
@@ -148,26 +167,29 @@ The linked transcripts preserve the relevant decision, clarification and applica
 | 2 Oct 2025  | ✓ External Review lodged with OIC (ER2)                 | [ER2 Application](/resources/Er2.pdf) |
 | 15 Jan 2026 | ~ OIC acknowledgement received for ER2                  | [ER2 OIC Email](/resources/Er2_oic_email.pdf), [ER2 Acknowledge Letter](/resources/Er2_ack_letter.pdf) |
 
-### 📝 FOI2 Summary
-
-**What was asked:**  
-Documents relating to AWAC consideration of DI oversight, internal assessment of DI-related data or risk issues, and current DI procedures or operational guidance.
-
-**What was revealed:**  
-- The initial and internal review decisions refused access under section 26 for the documents within the specified scope.
-- The applicant disputes the adequacy and scope of the searches. These objections are not findings that the searches were unreasonable.
-- FOI4 subsequently disclosed [Appointment and designation templates](/resources/FOI2025-059_Release_01_Appointment_Templates.pdf) and training material under the broader DI/GI framework ([Animal Welfare 2020 training material](/resources/FOI2025-059_Release_04_Animal_Welfare_Training.pdf), [The Regulatory Role training material](/resources/FOI2025-059_Release_06_Regulatory_Role_Training.pdf)); FOI5 disclosed a general-inspector training report and AWAC annual reports for 2022 and 2023. Those disclosures must be considered alongside the earlier scope-specific refusals.
-- The FOI4 release includes [search forms concerning the second application](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=19) (Documents 8–10, original packet pp. 24–32). One form records that documents were excluded because they did not refer specifically to DIs; another refers to AWAC's inspector training report while recording that the relevant consideration was not distinct from general inspectors. These are the agency officers' recorded search comments, not an independent finding that the searches were sufficient.
-- On 15 September 2026 OIC invited the applicant to reconsider continuing ER2 and ER3 following the FOI1 decision. The applicant confirmed that both should continue. On 16 September OIC advised that no further submissions were required at that time. See [the 15–16 September email exchange (PDF)](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.pdf).
-
-**Structural question — Process vacuum:** Are the management procedures, risk controls and advisory arrangements relevant to DI activity adequate, including where they sit within the broader General Inspector framework? The FOI2 refusals alone do not establish that no such controls exist in any form.
-
-**Status:** ER2 (F2025358) — continuation confirmed 15–16 September 2026; no later determination identified in the records examined.
-
 ---
 
-## 🔁 Cycle 3 – FOI3: Ministerial Briefings & Integrity Channels  
+## 🔁 Cycle 3 – FOI3: Ministerial Briefings & Integrity Channels
 *From missing data → to missing escalation pathways.*
+
+### 📝 FOI3 Summary
+
+**The short answer.** The department said it could not find records that matched the request. Citizen A used search forms released later to ask the independent reviewer to look more closely at how the department searched.
+
+**What was asked:**
+
+Specified ministerial and parliamentary briefing documents, communications with oversight bodies, and internal risk, audit or compliance records relating to the DI function.
+
+**What was revealed:**
+- DPIRD's initial and internal review decisions maintained that documents within the specified scope were not identified.
+- The 13 October 2025 decision (paragraphs 23–27) states that DIs are a subclass of General Inspectors, that outcome data is not recorded according to whether GI or DI powers were required, and that DPIRD does not have a separate DI-specific regulatory framework, risk assessments or internal compliance reports.
+- On 14 July 2026 the OIC advised that ER3 had been allocated to a review officer. On 15 July the applicant submitted further arguments about the searches and scope assessment, drawing on [search records disclosed through FOI4](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) (Documents 2–7, original packet pp. 6–23). These arguments remain submissions, not findings by the OIC. See the [15 July submission (PDF)](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.pdf) and the [DPIRD correspondence excerpts (PDF)](/resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.pdf).
+- Document 2 records 53 results in an Objective workspace and 31 in OneDrive; Document 5 records 57 results. The forms classify the located records as outside scope. These figures are search hits, not necessarily distinct documents or proof of responsive records. Document 7 states that its author restricted the search to the third category of the request. See [Document 2](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1), [Document 5](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=9) and [Document 7](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=15). The adequacy of the overall searches remains a matter for ER3.
+- On 15–16 September 2026 the applicant confirmed continuation of ER3 alongside ER2, and OIC indicated no further submission was required at that time. See [the email exchange (PDF)](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.pdf).
+
+**Structural question — Accountability vacuum:** What records enable the relevant decision-makers to assess and respond to risks and outcomes of the DI function? The refusals do not establish that no ministerial or departmental oversight of any kind occurred.
+
+**Status:** ER3 (F2025435) — continuation confirmed 15–16 September 2026; no later determination identified in the records examined.
 
 ### 📅 FOI3 – Timeline
 
@@ -185,26 +207,28 @@ Documents relating to AWAC consideration of DI oversight, internal assessment of
 | 14 Jul 2026 | ~ OIC assigns ER3 to a review officer | [Allocation extract (PDF)](/resources/OIC_F2025435_2026-07-14_15_Procedural_Extracts.pdf) |
 | 15 Jul 2026 | ~ Applicant files a supplementary submission citing the search records released under FOI4 | [Supplementary submission (PDF)](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.pdf) |
 
-### 📝 FOI3 Summary
-
-**What was asked:**  
-Specified ministerial and parliamentary briefing documents, communications with oversight bodies, and internal risk, audit or compliance records relating to the DI function.
-
-**What was revealed:**
-- DPIRD's initial and internal review decisions maintained that documents within the specified scope were not identified.
-- The 13 October 2025 decision (paragraphs 23–27) states that DIs are a subclass of General Inspectors, that outcome data is not recorded according to whether GI or DI powers were required, and that DPIRD does not have a separate DI-specific regulatory framework, risk assessments or internal compliance reports.
-- On 14 July 2026 the OIC advised that ER3 had been allocated to a review officer. On 15 July the applicant submitted further arguments about the searches and scope assessment, drawing on [search records disclosed through FOI4](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1) (Documents 2–7, original packet pp. 6–23). These arguments remain submissions, not findings by the OIC. See the [15 July submission (PDF)](/resources/OIC_F2025435_2026-07-15_Supplementary_Submission.pdf) and the [DPIRD correspondence excerpts (PDF)](/resources/OIC_F2025435_DPIRD_Record_Structure_and_Engagement.pdf).
-- Document 2 records 53 results in an Objective workspace and 31 in OneDrive; Document 5 records 57 results. The forms classify the located records as outside scope. These figures are search hits, not necessarily distinct documents or proof of responsive records. Document 7 states that its author restricted the search to the third category of the request. See [Document 2](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=1), [Document 5](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=9) and [Document 7](/resources/FOI2025-059_Release_02_FOI_Search_Records.pdf#page=15). The adequacy of the overall searches remains a matter for ER3.
-- On 15–16 September 2026 the applicant confirmed continuation of ER3 alongside ER2, and OIC indicated no further submission was required at that time. See [the email exchange (PDF)](/resources/OIC_F2025358_F2025435_2026-09-15_16_Continuation.pdf).
-
-**Structural question — Accountability vacuum:** What records enable the relevant decision-makers to assess and respond to risks and outcomes of the DI function? The refusals do not establish that no ministerial or departmental oversight of any kind occurred.
-
-**Status:** ER3 (F2025435) — continuation confirmed 15–16 September 2026; no later determination identified in the records examined.
-
 ---
 
-## 🔁 Cycle 4 – FOI4: Administrative Infrastructure & Assurance Gaps  
+## 🔁 Cycle 4 – FOI4: Administrative Infrastructure & Assurance Gaps
 *The system was asked to prove that it keeps records of its own existence.*
+
+### 📝 FOI4 Summary
+
+**The short answer.** The department released 115 pages about appointments, training, recordkeeping and previous searches. It later found one more financial record and withheld it under the Cabinet exemption.
+
+**What was asked:**
+
+Records relating to appointment, training, recordkeeping, previous FOI searches and financial arrangements. The agreed October 2025 scope included records relating to DIs within the broader GI framework.
+
+**What was revealed:**
+
+- DPIRD sought extensions at both stages. The applicant applied for internal review when the absence of a decision counted as a refusal. DPIRD issued its decision on 28 April 2026.
+- DPIRD released 5 documents in full and 18 in edited form, withheld 2 in full and identified 1 already public. The release included recordkeeping material, FOI search forms, appointment papers and training materials. See paragraph 8 of the 26 June addendum.
+- The April decision refused three specified scope points under section 26: DI/GI recordkeeping compliance risk assessments or audits, relevant chart-of-accounts or cost centre codes, and the requested budget submissions or internal financial reports.
+- The June addendum records further searches and identifies an additional in-scope financial document (Document 20), refused under the Cabinet and Executive Council exemption. Two scope points remain subject to section 26.
+- The applicant confirmed that the addendum did not resolve the external review. OIC acknowledged that correspondence on 29 June 2026.
+
+**Status:** ER4 (F2026197) — continuation confirmed 26–29 June 2026; no later determination identified in the records examined.
 
 ### 📅 FOI4 – Timeline
 
@@ -225,18 +249,6 @@ Specified ministerial and parliamentary briefing documents, communications with 
 | 26 Jun 2026 | ∅ / ✖ Addendum after further searches: one additional in-scope document identified and refused under the Cabinet exemption; two scope points remain under section 26 | [Addendum Notice of Decision (PDF; redacted)](/resources/FOI2025-059_2026-06-26_Addendum_Notice_of_Decision.pdf) |
 | 26–29 Jun 2026 | ~ Applicant confirms continuation of ER4; OIC acknowledges receipt | [Continuation and OIC acknowledgment (PDF)](/resources/OIC_F2026197_2026-06-26_29_Continuation.pdf) |
 
-### 📝 FOI4 Summary
-
-**What was asked:**  
-Records relating to appointment, training, recordkeeping, previous FOI searches and financial arrangements. The agreed October 2025 scope included records relating to DIs within the broader GI framework.
-
-**What was revealed:**  
-- DPIRD sought extensions at both stages. The applicant applied for internal review when the absence of a decision counted as a refusal. DPIRD issued its decision on 28 April 2026.
-- DPIRD released 5 documents in full and 18 in edited form, withheld 2 in full and identified 1 already public. The release included recordkeeping material, FOI search forms, appointment papers and training materials. See paragraph 8 of the 26 June addendum.
-- The April decision refused three specified scope points under section 26: DI/GI recordkeeping compliance risk assessments or audits, relevant chart-of-accounts or cost centre codes, and the requested budget submissions or internal financial reports.
-- The June addendum records further searches and identifies an additional in-scope financial document (Document 20), refused under the Cabinet and Executive Council exemption. Two scope points remain subject to section 26.
-- The applicant confirmed that the addendum did not resolve the external review. OIC acknowledged that correspondence on 29 June 2026.
-
 ### 📂 FOI4 — 115-page disclosed evidence
 
 The 28 April 2026 release packet is preserved in seven files. All 115 released pages are represented, including the agency's existing edits and exemptions. The full document and original packet-page map are in the [FOI4 disclosure index](/resources#foi4-115-page-disclosure).
@@ -249,12 +261,28 @@ The 28 April 2026 release packet is preserved in seven files. All 115 released p
 
 **Question still open.** Who checks whether these arrangements work, whether inspectors have enough resources and whether the department follows its recordkeeping duties? The release describes the arrangements. The June addendum also confirms that one additional financial record exists and is withheld.
 
-**Status:** ER4 (F2026197) — continuation confirmed 26–29 June 2026; no later determination identified in the records examined.
-
 ---
 
 ## 🔁 Cycle 5 – FOI5: Minister’s Office Oversight (AWAC & DI Governance)
 *A vertical test of whether the Minister’s office held any real trace of oversight.*
+
+### 📝 FOI5 Summary
+
+**The short answer.** The Minister’s office released two Animal Welfare Advisory Committee annual reports and a report on inspector training. It withheld four briefing and drafting documents under the Cabinet exemption.
+
+**What was asked:**
+
+Ministerial records about DI performance and governance, AWAC annual reports and advice.
+
+**What was revealed:**
+- The Minister's February 2026 decision lists three disclosed documents (with out-of-scope content removed): general inspector training requirements, AWAC's 2023 annual report, and its 2022 annual report.
+- Four documents were refused in full under Schedule 1 clause 1: a briefing note and three associated legislative drafting documents. Their contents cannot be inferred from the exemption alone.
+- The decision states a timeframe beginning in February 2024, although its account of the application identifies earlier requested dates. The search and scope issues remain distinct from the exemption claim.
+- Internal review was unavailable because the Minister made the original decision as principal officer.
+
+**Structural question — Ministerial visibility and accountability:** The released reports establish that AWAC did produce annual reports and undertake work. The question is what oversight occurred specifically in relation to DI administration and what subsequent records exist, not whether AWAC ever functioned.
+
+**Status:** ER5 (F2026202) — OIC correspondence dated 10 April 2026; no later determination identified in the records examined.
 
 ### 📅 FOI5 – Timeline
 
@@ -268,21 +296,6 @@ The 28 April 2026 release packet is preserved in seven files. All 115 released p
 | 10 Mar 2026  | ✖ Ministerial FOI Unit confirms no internal review is available because the original decision was made by the principal officer | [FOI5 IR Request + Rejection](/resources/Foi5_ir_rejection.pdf) |
 | Mar 2026     | ✓ External Review lodged with OIC (ER5) | [ER5 Acknowledge Email](/resources/Er5_ack_email.pdf) |
 | 10 Apr 2026 | ~ OIC asks the applicant to identify the additional documents she believes the Minister holds and explain why (F2026202) | [Information Commissioner’s letter](/resources/OIC_F2026202_2026-04-10_Information_Commissioner_Letter.pdf), [Cover email (PDF)](/resources/OIC_F2026202_2026-04-10_Transmission.pdf) |
-
-### 📝 FOI5 Summary
-
-**What was asked:**  
-Ministerial records about DI performance and governance, AWAC annual reports and advice.
-
-**What was revealed:**
-- The Minister's February 2026 decision lists three disclosed documents (with out-of-scope content removed): general inspector training requirements, AWAC's 2023 annual report, and its 2022 annual report.
-- Four documents were refused in full under Schedule 1 clause 1: a briefing note and three associated legislative drafting documents. Their contents cannot be inferred from the exemption alone.
-- The decision states a timeframe beginning in February 2024, although its account of the application identifies earlier requested dates. The search and scope issues remain distinct from the exemption claim.
-- Internal review was unavailable because the Minister made the original decision as principal officer.
-
-**Structural question — Ministerial visibility and accountability:** The released reports establish that AWAC did produce annual reports and undertake work. The question is what oversight occurred specifically in relation to DI administration and what subsequent records exist, not whether AWAC ever functioned.
-
-**Status:** ER5 (F2026202) — OIC correspondence dated 10 April 2026; no later determination identified in the records examined.
 
 ---
 
