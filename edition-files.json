@@ -171,5 +171,17 @@
  "public/resources/primary_industries_plan_2020_24.pdf": null,
  "public/resources/primary_industries_plan_2023_update.pdf": null,
  "public/resources/regulatory_compliance_approach.pdf": null,
- "public/resources/transparency_org.pdf": null
+ "public/resources/transparency_org.pdf": null,
+ "edition/index.html": "695afa68f4aa6e684a113b8179a84738ebb52fd1a848a69b9de09fa544714c1b",
+ "edition/about/index.html": "debe0edc51613bec45fa1e52bdb3f111102b2e431b649ded7ac5f84e75f73b81",
+ "edition/compare/index.html": "2a547fea810d9b5056b6781638c12ca813b86b0f7c4424a09f0e2db6b81300e5",
+ "edition/action-log/index.html": "88ef8fee762946dd7460fb36799e6a81a0ea8ac1151c5aca7ebac3fa6118954f",
+ "edition/democratic-illusion/index.html": "91391fd01abc1cd251f561788d7502f4b8756120208115294b47e96e2a303628",
+ "edition/oversight-matrix/index.html": "9948b1f552b752e0c6a5eb58d7ed90cada67fc6a27ebd6c186ac4946cf578a4c",
+ "edition/contradictions/index.html": "9910ea95186b01b68560b330a1cf74d8c9eb4fbc231b625e3ed9a84419ab7fab",
+ "edition/legislative-timeline/index.html": "95969a4bbbace167689f716bc71a24dc7ab0e8ebe58a9cfee130321d841ffb0d",
+ "edition/oic-starvation/index.html": "071bfa0758f5b79228606a18d8942e495b26ccfe0610147dfd54eb775a2cbe3d",
+ "edition/resources/index.html": "6e13493d6d158da9d20805c3aa8e33e1b9432564cacab4896e73c0bc13196899",
+ "edition/search.json": "28872c9c33d34d48f045aab4b007de10cb8e05a8d963af54afaabb923db11a2b",
+ "edition/style.css": "efb7c83716905089eaf978f0aaa8cfeade947ca1bae1e13d5d9d7a2ebe109686"
 }
