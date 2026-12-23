@@ -155,3 +155,11 @@ dialog.enlarged{width:min(96vw,94rem);max-width:96vw;max-height:96dvh;padding:0;
 @media(max-width:1000px){.folio{grid-template-columns:1fr}.portrait{float:none;width:72%;max-width:23rem;margin:0 auto 1rem;display:block}}
 @media(max-width:500px){.filters button{font-size:.94rem;padding:.35rem .58rem}.datarow{gap:.3rem;grid-template-columns:4.1rem 1fr 5rem}.datarow,.datarow strong{font-size:.89rem}}
 @media print{.filters,.zoom span{display:none!important}.measure[hidden]{display:block!important}.measure,.sourceplate{break-inside:avoid}.datarow b{print-color-adjust:exact}}
+
+/* Reading rhythm for the fourth edition’s longer findings. */
+.hero .lead p+p{margin-top:.65em}
+#requests .rows span{font:1.17rem/1.55 var(--serif);min-width:0;overflow-wrap:anywhere}
+#requests .rows em{font: .94rem/1.55 var(--sans);color:var(--muted)}
+#requests .rows strong{font-size:1.32rem}
+#three-questions .copy,.browse .colophon{margin-top:2rem}
+@media(max-width:680px){#requests .rows a{display:block}#requests .rows b{display:block;margin-bottom:.5rem}}
